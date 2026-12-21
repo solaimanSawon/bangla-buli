@@ -1,0 +1,24 @@
+*{box-sizing:border-box}body{margin:0;font-family:'Hind Siliguri',sans-serif;background:#171923;color:#e8e6f0;line-height:1.6}
+header{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:rgba(23,25,35,.92);backdrop-filter:blur(8px);z-index:5;border-bottom:1px solid #2b2e40}
+.logo{font-size:24px;font-weight:700;color:#fff;text-decoration:none}.logo span{color:#a5a0d8}nav a{color:#c9c6dc;text-decoration:none;margin-left:18px}
+main{max-width:1100px;margin:auto;padding:0 20px 60px}.hero{text-align:center;padding:64px 0 30px}.tag{color:#a5a0d8;letter-spacing:2px}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.25;margin:10px 0}.sub{color:#b9b6cc;max-width:640px;margin:auto}
+.searchbox{display:flex;gap:8px;max-width:640px;margin:28px auto}input,select{flex:1;padding:14px 16px;border-radius:12px;border:1px solid #3a3e57;background:#202233;color:#fff;font-family:inherit;font-size:16px;min-width:0}
+button{padding:12px 20px;border-radius:12px;border:1px solid #3a3e57;background:#262940;color:#e8e6f0;font-family:inherit;cursor:pointer;transition:.2s}button:hover{transform:translateY(-2px);border-color:#a5a0d8}
+.primary,#searchBtn{background:#5b57a8;border-color:#5b57a8;color:#fff;font-weight:600}
+.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.stat{background:#202233;border:1px solid #2b2e40;border-radius:14px;padding:10px 22px}.stat b{font-size:24px;display:block;color:#c7c3ec}
+.wod{max-width:640px;margin:22px auto;background:linear-gradient(135deg,#26294a,#202233);border:1px solid #3a3e6b;border-radius:18px;padding:20px}
+section{padding:34px 0}h2{font-size:28px}.muted{color:#b9b6cc}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.chip{padding:7px 14px;border-radius:999px;font-size:14px}.chip.active{background:#5b57a8;color:#fff;border-color:#5b57a8}.small .chip{font-size:13px;padding:5px 12px}
+.toolbar{display:flex;justify-content:space-between;align-items:center;margin:14px 0;color:#b9b6cc}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:#202233;border:1px solid #2b2e40;border-radius:18px;padding:20px;transition:.25s}.card:hover{transform:translateY(-4px);border-color:#4a4e73}
+.word{font-size:30px;font-weight:700}.roman{color:#a5a0d8;font-size:14px}.meaning{font-size:19px;color:#d8d4f5}.meta{color:#9d9ab5;font-size:14px}
+.badge{display:inline-block;background:#2c2f4d;color:#c7c3ec;border-radius:999px;padding:2px 10px;font-size:13px;margin-right:6px}
+.actions{display:flex;gap:8px;margin-top:14px}.actions button{padding:7px 12px;font-size:14px}.fav.on{color:#e8c87a;border-color:#e8c87a}
+.empty{text-align:center;color:#b9b6cc;padding:40px}.quizcard{max-width:640px}.opt{display:block;width:100%;text-align:left;margin:8px 0}.opt.right{background:#2e5b4f}.opt.wrong{background:#6b3440}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.note{background:#1d1f2e;border-radius:18px;padding:24px;margin-top:20px}
+footer{text-align:center;padding:30px;color:#9d9ab5;border-top:1px solid #2b2e40}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.65);display:flex;align-items:center;justify-content:center;padding:18px;z-index:10}.modal[hidden]{display:none}
+.modalbox{background:#22243a;border-radius:20px;padding:28px;max-width:560px;width:100%;max-height:88vh;overflow:auto;position:relative}.close{position:absolute;top:12px;right:12px;padding:6px 12px}
+@media(max-width:640px){nav a{margin-left:10px;font-size:14px}.searchbox{flex-direction:column}.hero{padding:40px 0 20px}}
