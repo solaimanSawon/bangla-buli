@@ -1,7 +1,7 @@
 const assert=require('assert');const {search,words}=require('../server');
 let n=0;const t=(name,fn)=>{fn();n++;console.log('ok',name);};
 t('dataset size',()=>assert(words.length>=250));
-t('regions 10',()=>assert.strictEqual(new Set(words.map(w=>w.region)).size,10));
+t('regions 11',()=>assert.strictEqual(new Set(words.map(w=>w.region)).size,11));
 t('search bangla word',()=>assert(search('কিতা').length>=2));
 t('search meaning',()=>assert(search('পানি').length>=10));
 t('search banglish',()=>assert(search('kita').length>=2));
