@@ -1,4 +1,4 @@
-const assert=require('assert');const {search,reverse,words}=require('../server');
+const assert=require('assert');const {search,reverse,paginate,words}=require('../server');
 let n=0;const t=(name,fn)=>{fn();n++;console.log('ok',name);};
 t('dataset size',()=>assert(words.length>=250));
 t('regions 11',()=>assert.strictEqual(new Set(words.map(w=>w.region)).size,11));
@@ -10,4 +10,7 @@ t('all entries complete',()=>words.forEach(w=>{assert(w.word&&w.meaning&&w.examp
 t('compare groups',()=>{const g=words.filter(w=>w.meaning==='আমি');assert(g.length>=9);});
 t('reverse ami tangail mui',()=>{const r=reverse('আমি','টাঙ্গাইল');assert.strictEqual(r.groups[0].meaning,'আমি');assert(r.groups[0].selected.some(w=>w.word==='মুই'));assert(r.groups[0].regions.length>=9);});
 t('reverse pani grouped',()=>{const r=reverse('পানি');assert(r.groups[0].regions.length>=5);});
+t('paginate default 24',()=>{const r=paginate(words);assert.strictEqual(r.words.length,24);assert.strictEqual(r.total,words.length);assert.strictEqual(r.limit,24);assert.strictEqual(r.offset,0);});
+t('paginate offset next page',()=>{const r=paginate(words,{limit:24,offset:24});assert.strictEqual(r.words[0].id,words[24].id);assert.strictEqual(r.words.length,24);});
+t('paginate limit clamped',()=>{assert.strictEqual(paginate(words,{limit:500}).limit,100);assert.strictEqual(paginate(words,{limit:0}).limit,24);});
 console.log(n+' tests passed');

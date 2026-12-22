@@ -38,7 +38,11 @@ app.get('/api/words/:id/comments',async(req,res)=>res.json({comments:await listR
 app.get('/api/admin/submissions',async(req,res)=>{const token=process.env.ADMIN_TOKEN;
  if(!token||req.headers['x-admin-token']!==token)return res.status(401).json({error:'unauthorized'});
  res.json({corrections:await listRows('corrections',null,true),comments:await listRows('comments',null,true)});});
-app.get('/api/words',(req,res)=>{let list=search(req.query.q);if(req.query.region)list=list.filter(w=>w.region===req.query.region);if(req.query.category)list=list.filter(w=>w.category===req.query.category);res.json({total:list.length,words:list.slice(0,500)});});
+function paginate(list,query={}){const limit=Math.min(100,Math.max(1,parseInt(query.limit)||24));const offset=Math.max(0,parseInt(query.offset)||0);
+ return{total:list.length,limit,offset,words:list.slice(offset,offset+limit)};}
+app.get('/api/words',(req,res)=>{let list=search(req.query.q);if(req.query.region)list=list.filter(w=>w.region===req.query.region);if(req.query.category)list=list.filter(w=>w.category===req.query.category);
+ if(req.query.ids!==undefined){const ids=new Set(String(req.query.ids).split(',').filter(Boolean).map(Number));list=list.filter(w=>ids.has(w.id));}
+ res.json(paginate(list,req.query));});
 app.get('/api/words/:id',(req,res)=>{const w=words.find(x=>x.id==req.params.id);if(!w)return res.status(404).json({error:'not found'});res.json({...w,sameMeaning:words.filter(x=>x.meaning===w.meaning&&x.id!==w.id)});});
 app.get('/api/stats',(req,res)=>{const by=k=>words.reduce((a,w)=>(a[w[k]]=(a[w[k]]||0)+1,a),{});res.json({total:words.length,regions:by('region'),categories:by('category'),meanings:new Set(words.map(w=>w.meaning)).size});});
 app.get('/api/compare',(req,res)=>{const m=req.query.meaning;const list=m?words.filter(w=>w.meaning===m):words;const groups={};list.forEach(w=>{(groups[w.meaning]=groups[w.meaning]||[]).push(w)});res.json({groups:Object.entries(groups).map(([meaning,items])=>({meaning,items}))});});
@@ -55,4 +59,4 @@ app.get('/api/word-of-day',(req,res)=>{const d=new Date();const seed=d.getFullYe
 app.get('/api/quiz',(req,res)=>{const pool=[...words].sort(()=>Math.random()-.5).slice(0,10);const questions=pool.map(w=>{const opts=[w.meaning,...[...new Set(words.map(x=>x.meaning))].filter(m=>m!==w.meaning).sort(()=>Math.random()-.5).slice(0,3)].sort(()=>Math.random()-.5);return{id:w.id,word:w.word,region:w.region,options:opts,answer:w.meaning};});res.json({questions});});
 app.get('*',(req,res)=>res.sendFile(path.join(__dirname,'public','index.html')));
 if(require.main===module)app.listen(process.env.PORT||3000,()=>console.log('Bangla Buli running'));
-module.exports={app,search,reverse,words};
+module.exports={app,search,reverse,paginate,words};

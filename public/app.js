@@ -1,6 +1,6 @@
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 window.addEventListener('load',()=>{if(!location.hash)window.scrollTo(0,0);});
-const $=s=>document.querySelector(s);let region='',category='',favOnly=false,allWords=[],mode='forward';
+const $=s=>document.querySelector(s);let region='',category='',favOnly=false,allWords=[],mode='forward';const PAGE_SIZE=24;let shownWords=[],totalWords=0;
 const favs=new Set(JSON.parse(localStorage.getItem('bangla-buli-favs')||'[]'));
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 async function api(p){const r=await fetch(p);return r.json();}
@@ -18,7 +18,7 @@ function renderSuggestions(list,raw){const box=$('#suggestions');suggestions=lis
  box.innerHTML=suggestions.length?suggestions.map((w,i)=>mode==='reverse'
  ?`<button type="button" role="option" class="suggestion" data-i="${i}"><span class="s-word">${esc(w.meaning)}</span><span class="s-meaning">${esc(w.items.slice(0,4).map(x=>x.word).join(', '))}</span><span class="s-region">${w.regions.length} অঞ্চল</span></button>`
  :`<button type="button" role="option" class="suggestion" data-i="${i}"><span class="s-word">${esc(w.word)}</span><span class="s-meaning">বইয়ের অর্থ: ${esc(w.meaning)}</span><span class="s-region">${esc(w.region)}</span></button>`).join('')
- +(list.length>suggestions.length?`<button type="button" class="suggestion-more">আরও ${list.length-suggestions.length}টি ফলাফল — সব দেখুন</button>`:'')
+ +((mode==='forward'?totalWords:list.length)>suggestions.length?`<button type="button" class="suggestion-more">আরও ${(mode==='forward'?totalWords:list.length)-suggestions.length}টি ফলাফল — সব দেখুন</button>`:'')
  :`<div class="suggestion-empty">“${esc(raw)}” — কোনো শব্দ পাওয়া যায়নি</div>`;
  box.hidden=false;$('#search').setAttribute('aria-expanded','true');
  box.querySelectorAll('.suggestion').forEach(b=>b.onclick=()=>selectSuggestion(suggestions[+b.dataset.i]));
@@ -30,13 +30,13 @@ function setActiveSuggestion(i){const items=[...document.querySelectorAll('.sugg
  activeSuggestion=(i+items.length)%items.length;
  items.forEach((b,j)=>b.classList.toggle('active',j===activeSuggestion));
  items[activeSuggestion].scrollIntoView({block:'nearest'});}
-async function load(){const raw=$('#search').value.trim(),q=encodeURIComponent(raw),seq=++loadSeq;
+async function load(append=false){const raw=$('#search').value.trim(),q=encodeURIComponent(raw),seq=++loadSeq;
  if(mode==='reverse'){const sel=$('#reverseRegion').value;
   if(!raw){$('#count').textContent='';$('#searchCount').textContent='বইয়ের শব্দ লিখুন — যেমন আমি, পানি, কী';
-   $('#grid').innerHTML='';$('#empty').textContent='বইয়ের শব্দ লিখলে অঞ্চল ধরে আঞ্চলিক শব্দ দেখাবে।';$('#empty').hidden=false;hideSuggestions();return;}
+   shownWords=[];totalWords=0;$('#showMore').hidden=true;$('#grid').innerHTML='';$('#empty').textContent='বইয়ের শব্দ লিখলে অঞ্চল ধরে আঞ্চলিক শব্দ দেখাবে।';$('#empty').hidden=false;hideSuggestions();return;}
   const d=await api(`/api/reverse?q=${q}&region=${encodeURIComponent(sel)}`);
   if(seq!==loadSeq)return;
-  allWords=d.groups.flatMap(g=>g.items);
+  allWords=d.groups.flatMap(g=>g.items);shownWords=allWords;totalWords=d.total;$('#showMore').hidden=true;
   $('#count').textContent=d.total+'টি ফলাফল';
   $('#searchCount').textContent=raw?`“${raw}” — ${d.total}টি আঞ্চলিক শব্দ, ${d.groups.length}টি বইয়ের অর্থ`:'বইয়ের শব্দ লিখুন, অঞ্চলভেদে কী বলে দেখুন';
   $('#grid').innerHTML=d.groups.map(g=>`<div class="reverse-group"><h3>বইয়ের অর্থ: ${esc(g.meaning)}</h3>
@@ -46,13 +46,17 @@ async function load(){const raw=$('#search').value.trim(),q=encodeURIComponent(r
   $('#empty').hidden=d.total>0;
   if(document.activeElement===$('#search'))renderSuggestions(d.groups,raw);
   return;}
- const d=await api(`/api/words?q=${q}&region=${encodeURIComponent(region)}&category=${encodeURIComponent(category)}`);
+ const offset=append?shownWords.length:0;
+ const ids=favOnly?`&ids=${encodeURIComponent([...favs].join(','))}`:'';
+ const d=await api(`/api/words?q=${q}&region=${encodeURIComponent(region)}&category=${encodeURIComponent(category)}${ids}&limit=${PAGE_SIZE}&offset=${offset}`);
  if(seq!==loadSeq)return;
- allWords=d.words;let list=favOnly?allWords.filter(w=>favs.has(w.id)):allWords;
- $('#count').textContent=list.length+(raw?'টি ফলাফল':'টি শব্দ');
- $('#searchCount').textContent=raw?`“${raw}” খুঁজে ${list.length}টি ফলাফল`:'';
+ shownWords=append?[...shownWords,...d.words]:d.words;
+ totalWords=d.total;allWords=shownWords;const list=shownWords;
+ $('#count').textContent=totalWords?`${totalWords}টির মধ্যে ${list.length}টি দেখাচ্ছে`:'০টি শব্দ';
+ $('#searchCount').textContent=raw?`“${raw}” খুঁজে ${totalWords}টি ফলাফল`:'';
  $('#grid').innerHTML=list.map(card).join('');
- $('#empty').textContent=raw?`“${raw}” — কোনো শব্দ পাওয়া যায়নি। অন্য বানানে চেষ্টা করুন।`:'কোনো শব্দ পাওয়া যায়নি। অন্য বানানে চেষ্টা করুন।';
+ $('#showMore').hidden=list.length>=totalWords;
+ $('#empty').textContent=raw?`“${raw}” — কোনো শব্দ পাওয়া যায়নি। অন্য বানানে চেষ্টা করুন।`:(favOnly?'এখনো পছন্দের শব্দ নেই। শব্দে ★ চাপলে এখানে আসবে।':'কোনো শব্দ পাওয়া যায়নি। অন্য বানানে চেষ্টা করুন।');
  $('#empty').hidden=list.length>0;
  if(document.activeElement===$('#search'))renderSuggestions(list,raw);}
 window.toggleFav=(id,btn)=>{favs.has(id)?favs.delete(id):favs.add(id);localStorage.setItem('bangla-buli-favs',JSON.stringify([...favs]));btn.classList.toggle('on');if(favOnly)load();};
@@ -118,6 +122,7 @@ $('#modeForward').onclick=()=>setMode('forward');
 $('#modeReverse').onclick=()=>setMode('reverse');
 $('#reverseRegion').onchange=()=>load();
 $('#favOnly').onclick=()=>{favOnly=!favOnly;$('#favOnly').classList.toggle('fav',favOnly);load();};
+$('#showMore').onclick=()=>load(true);
 function chips(el,items,cb){el.innerHTML='<button class="chip active">সব</button>'+items.map(([k,v])=>`<button class="chip" data-v="${esc(k)}">${esc(k)} (${v})</button>`).join('');
  el.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{el.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');cb(b.dataset.v||'');load();});}
 async function init(){const s=await api('/api/stats');
