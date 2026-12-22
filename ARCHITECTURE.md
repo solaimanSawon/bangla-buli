@@ -1,4 +1,4 @@
-# Bolir Bhasha — Architecture & Plan
+# Bangla Buli — Architecture & Plan
 
 ## Idea
 Bangladesh regional dialect (ancholik vasha) dictionary: a visitor hears a regional word and learns its standard/book Bangla meaning, with region, category, example sentence and standard translation.

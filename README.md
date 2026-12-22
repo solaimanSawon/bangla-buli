@@ -1,8 +1,8 @@
-# বলির ভাষা (Bolir Bhasha)
+# বাংলা বুলি (Bangla Buli)
 
 Bangladesh regional dialect dictionary — learn a regional word's standard/book Bangla meaning.
 
-**Live Demo:** https://bolir-bhasha.vercel.app
+**Live Demo:** https://bangla-buli.vercel.app
 
 ## Features
 - 380 curated entries across 10 regions (Chattogram, Sylhet, Noakhali, Barishal, Rangpur, Rajshahi, Khulna, Mymensingh, Cumilla, old Dhaka)

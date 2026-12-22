@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s);let region='',category='',favOnly=false,allWords=[];
-const favs=new Set(JSON.parse(localStorage.getItem('bolir-favs')||'[]'));
+const favs=new Set(JSON.parse(localStorage.getItem('bangla-buli-favs')||'[]'));
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 async function api(p){const r=await fetch(p);return r.json();}
 function card(w){return `<article class="card"><div class="word">${esc(w.word)}</div><div class="roman">${esc(w.roman)}</div>
@@ -12,9 +12,9 @@ async function load(){const q=encodeURIComponent($('#search').value.trim());
  const d=await api(`/api/words?q=${q}&region=${encodeURIComponent(region)}&category=${encodeURIComponent(category)}`);
  allWords=d.words;let list=favOnly?allWords.filter(w=>favs.has(w.id)):allWords;
  $('#count').textContent=list.length+'টি শব্দ';$('#grid').innerHTML=list.map(card).join('');$('#empty').hidden=list.length>0;}
-window.toggleFav=(id,btn)=>{favs.has(id)?favs.delete(id):favs.add(id);localStorage.setItem('bolir-favs',JSON.stringify([...favs]));btn.classList.toggle('on');if(favOnly)load();};
+window.toggleFav=(id,btn)=>{favs.has(id)?favs.delete(id):favs.add(id);localStorage.setItem('bangla-buli-favs',JSON.stringify([...favs]));btn.classList.toggle('on');if(favOnly)load();};
 window.shareWord=async id=>{const w=allWords.find(x=>x.id===id)||await api('/api/words/'+id);const text=`${w.word} (${w.region}) — বইয়ের অর্থ: ${w.meaning}`;
- if(navigator.share)await navigator.share({title:'বলির ভাষা',text,url:location.href});else{await navigator.clipboard.writeText(text+' '+location.href);alert('কপি হয়েছে');}};
+ if(navigator.share)await navigator.share({title:'বাংলা বুলি',text,url:location.href});else{await navigator.clipboard.writeText(text+' '+location.href);alert('কপি হয়েছে');}};
 window.openWord=async id=>{const w=await api('/api/words/'+id);
  $('#modalBody').innerHTML=`<div class="word">${esc(w.word)}</div><div class="roman">${esc(w.roman)}</div>
  <div class="meaning">বইয়ের অর্থ: ${esc(w.meaning)}</div><p><span class="badge">${esc(w.region)}</span><span class="badge">${esc(w.category)}</span></p>
@@ -41,9 +41,9 @@ function showQ(){if(qi>=quiz.length){$('#quizBody').innerHTML=`<h3>স্কো�
  q.options.map(o=>`<button class="opt" onclick="answer(this,'${esc(o)}')">${esc(o)}</button>`).join('');}
 window.answer=(btn,val)=>{const q=quiz[qi];document.querySelectorAll('.opt').forEach(b=>{b.disabled=true;if(b.textContent===q.answer)b.classList.add('right');});
  if(val===q.answer)score++;else btn.classList.add('wrong');setTimeout(()=>{qi++;showQ();},900);};
-function mine(){return JSON.parse(localStorage.getItem('bolir-mine')||'[]');}
+function mine(){return JSON.parse(localStorage.getItem('bangla-buli-mine')||'[]');}
 function renderMine(){$('#myWords').innerHTML=mine().map(w=>`<p><b>${esc(w.word)}</b> (${esc(w.region)}) — ${esc(w.meaning)}</p>`).join('');}
 $('#addForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);const list=mine();
- list.push(Object.fromEntries(f.entries()));localStorage.setItem('bolir-mine',JSON.stringify(list));e.target.reset();renderMine();alert('যোগ হয়েছে');};
+ list.push(Object.fromEntries(f.entries()));localStorage.setItem('bangla-buli-mine',JSON.stringify(list));e.target.reset();renderMine();alert('যোগ হয়েছে');};
 $('#exportBtn').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(mine(),null,2)],{type:'application/json'}));a.download='my-words.json';a.click();};
 init();

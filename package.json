@@ -1,1 +1,1 @@
-{"dependencies":{"express":"^4.19.2"},"description":"Bolir Bhasha - Bangladesh regional dialect dictionary","engines":{"node":">=18"},"main":"server.js","name":"bolir-bhasha","scripts":{"start":"node server.js","test":"node test/api.test.js"},"version":"1.0.0"}
+{"dependencies":{"express":"^4.19.2"},"description":"Bangla Buli - Bangladesh regional dialect dictionary","engines":{"node":">=18"},"main":"server.js","name":"bangla-buli","scripts":{"start":"node server.js","test":"node test/api.test.js"},"version":"1.0.0"}
