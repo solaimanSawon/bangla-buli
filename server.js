@@ -2,7 +2,42 @@ const express=require('express');const path=require('path');const words=require(
 const app=express();app.use(express.json({limit:'200kb'}));app.use(express.static(path.join(__dirname,'public')));
 const norm=s=>String(s||'').toLowerCase().trim();
 function search(q){q=norm(q);if(!q)return words;return words.filter(w=>[w.word,w.meaning,w.roman,w.region,w.category].some(x=>norm(x).includes(q)));}
-app.get('/health',(req,res)=>res.json({ok:true,app:'Bangla Buli',words:words.length}));
+// PostgreSQL when DATABASE_URL is set (Neon on Vercel), otherwise in-memory
+let pool=null;const mem={corrections:[],comments:[]};let memId=1;
+if(process.env.DATABASE_URL){try{const {Pool}=require('pg');pool=new Pool({connectionString:process.env.DATABASE_URL,ssl:{rejectUnauthorized:false}});}catch(e){pool=null;}}
+let dbReady=null;
+function ensureDb(){if(!pool)return Promise.resolve(false);
+ if(!dbReady)dbReady=(async()=>{await pool.query(`CREATE TABLE IF NOT EXISTS corrections(id SERIAL PRIMARY KEY,word_id INT,word TEXT,name TEXT,suggested_meaning TEXT,suggested_example TEXT,note TEXT,status TEXT DEFAULT 'pending',created_at TIMESTAMPTZ DEFAULT now())`);
+  await pool.query(`CREATE TABLE IF NOT EXISTS comments(id SERIAL PRIMARY KEY,word_id INT,word TEXT,name TEXT,comment TEXT,status TEXT DEFAULT 'pending',created_at TIMESTAMPTZ DEFAULT now())`);return true;})().catch(()=>false);
+ return dbReady;}
+const clean=(v,max)=>String(v||'').replace(/<[^>]*>/g,'').trim().slice(0,max);
+const hits=new Map();
+function rateLimit(req,res,next){const ip=req.headers['x-forwarded-for']||req.ip||'x';const now=Date.now();
+ const list=(hits.get(ip)||[]).filter(t=>now-t<60000);list.push(now);hits.set(ip,list);
+ if(list.length>10)return res.status(429).json({error:'একটু পরে আবার চেষ্টা করুন'});next();}
+async function saveRow(table,row){if(await ensureDb()){const cols=Object.keys(row);
+  const r=await pool.query(`INSERT INTO ${table}(${cols.join(',')}) VALUES(${cols.map((_,i)=>'$'+(i+1)).join(',')}) RETURNING id,status,created_at`,Object.values(row));
+  return r.rows[0];}
+ const rec={id:memId++,...row,status:'pending',created_at:new Date().toISOString()};mem[table].push(rec);return rec;}
+async function listRows(table,wordId,all){if(await ensureDb()){
+  const r=all?await pool.query(`SELECT * FROM ${table} ORDER BY created_at DESC LIMIT 200`)
+   :await pool.query(`SELECT id,word_id,name,${table==='comments'?'comment':'suggested_meaning,suggested_example,note'},status,created_at FROM ${table} WHERE word_id=$1 AND status='approved' ORDER BY created_at DESC LIMIT 50`,[wordId]);
+  return r.rows;}
+ return mem[table].filter(x=>all||(x.word_id==wordId&&x.status==='approved')).slice().reverse();}
+app.get('/health',async(req,res)=>res.json({ok:true,app:'Bangla Buli',words:words.length,db:(await ensureDb())?'postgres':'memory'}));
+app.post('/api/words/:id/corrections',rateLimit,async(req,res)=>{const w=words.find(x=>x.id==req.params.id);if(!w)return res.status(404).json({error:'শব্দ পাওয়া যায়নি'});
+ const suggested_meaning=clean(req.body.suggestedMeaning,200),suggested_example=clean(req.body.suggestedExample,300),note=clean(req.body.note,500);
+ if(!suggested_meaning&&!suggested_example&&!note)return res.status(400).json({error:'সংশোধনের বিবরণ লিখুন'});
+ const rec=await saveRow('corrections',{word_id:w.id,word:w.word,name:clean(req.body.name,60),suggested_meaning,suggested_example,note});
+ res.status(201).json({ok:true,id:rec.id,status:'pending',message:'ধন্যবাদ! আপনার সংশোধন পর্যালোচনার অপেক্ষায় আছে।'});});
+app.post('/api/words/:id/comments',rateLimit,async(req,res)=>{const w=words.find(x=>x.id==req.params.id);if(!w)return res.status(404).json({error:'শব্দ পাওয়া যায়নি'});
+ const comment=clean(req.body.comment,500);if(comment.length<2)return res.status(400).json({error:'মন্তব্য লিখুন'});
+ const rec=await saveRow('comments',{word_id:w.id,word:w.word,name:clean(req.body.name,60)||'অতিথি',comment});
+ res.status(201).json({ok:true,id:rec.id,status:'pending',message:'ধন্যবাদ! আপনার মন্তব্য পর্যালোচনার পর প্রকাশিত হবে।'});});
+app.get('/api/words/:id/comments',async(req,res)=>res.json({comments:await listRows('comments',+req.params.id)}));
+app.get('/api/admin/submissions',async(req,res)=>{const token=process.env.ADMIN_TOKEN;
+ if(!token||req.headers['x-admin-token']!==token)return res.status(401).json({error:'unauthorized'});
+ res.json({corrections:await listRows('corrections',null,true),comments:await listRows('comments',null,true)});});
 app.get('/api/words',(req,res)=>{let list=search(req.query.q);if(req.query.region)list=list.filter(w=>w.region===req.query.region);if(req.query.category)list=list.filter(w=>w.category===req.query.category);res.json({total:list.length,words:list.slice(0,500)});});
 app.get('/api/words/:id',(req,res)=>{const w=words.find(x=>x.id==req.params.id);if(!w)return res.status(404).json({error:'not found'});res.json({...w,sameMeaning:words.filter(x=>x.meaning===w.meaning&&x.id!==w.id)});});
 app.get('/api/stats',(req,res)=>{const by=k=>words.reduce((a,w)=>(a[w[k]]=(a[w[k]]||0)+1,a),{});res.json({total:words.length,regions:by('region'),categories:by('category'),meanings:new Set(words.map(w=>w.meaning)).size});});
