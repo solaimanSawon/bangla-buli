@@ -8,10 +8,32 @@ function card(w){return `<article class="card"><div class="word">${esc(w.word)}<
 <div class="actions"><button onclick="openWord(${w.id})">বিস্তারিত</button>
 <button class="fav ${favs.has(w.id)?'on':''}" onclick="toggleFav(${w.id},this)">★</button>
 <button onclick="shareWord(${w.id})">শেয়ার</button></div></article>`;}
-async function load(){const q=encodeURIComponent($('#search').value.trim());
+let loadSeq=0,suggestions=[],activeSuggestion=-1;
+function scrollToResults(){$('#words').scrollIntoView({behavior:'smooth',block:'start'});}
+function hideSuggestions(){$('#suggestions').hidden=true;$('#search').setAttribute('aria-expanded','false');activeSuggestion=-1;}
+function renderSuggestions(list,raw){const box=$('#suggestions');suggestions=list.slice(0,8);activeSuggestion=-1;
+ if(!raw){hideSuggestions();return;}
+ box.innerHTML=suggestions.length?suggestions.map((w,i)=>`<button type="button" role="option" class="suggestion" data-i="${i}"><span class="s-word">${esc(w.word)}</span><span class="s-meaning">বইয়ের অর্থ: ${esc(w.meaning)}</span><span class="s-region">${esc(w.region)}</span></button>`).join('')
+ +(list.length>suggestions.length?`<button type="button" class="suggestion-more">আরও ${list.length-suggestions.length}টি ফলাফল — সব দেখুন</button>`:'')
+ :`<div class="suggestion-empty">“${esc(raw)}” — কোনো শব্দ পাওয়া যায়নি</div>`;
+ box.hidden=false;$('#search').setAttribute('aria-expanded','true');
+ box.querySelectorAll('.suggestion').forEach(b=>b.onclick=()=>selectSuggestion(suggestions[+b.dataset.i]));
+ const more=box.querySelector('.suggestion-more');if(more)more.onclick=()=>submitSearch();}
+async function selectSuggestion(w){if(!w)return;hideSuggestions();$('#search').value=w.word;await load();hideSuggestions();openWord(w.id);}
+function setActiveSuggestion(i){const items=[...document.querySelectorAll('.suggestion')];if(!items.length)return;
+ activeSuggestion=(i+items.length)%items.length;
+ items.forEach((b,j)=>b.classList.toggle('active',j===activeSuggestion));
+ items[activeSuggestion].scrollIntoView({block:'nearest'});}
+async function load(){const raw=$('#search').value.trim(),q=encodeURIComponent(raw),seq=++loadSeq;
  const d=await api(`/api/words?q=${q}&region=${encodeURIComponent(region)}&category=${encodeURIComponent(category)}`);
+ if(seq!==loadSeq)return;
  allWords=d.words;let list=favOnly?allWords.filter(w=>favs.has(w.id)):allWords;
- $('#count').textContent=list.length+'টি শব্দ';$('#grid').innerHTML=list.map(card).join('');$('#empty').hidden=list.length>0;}
+ $('#count').textContent=list.length+(raw?'টি ফলাফল':'টি শব্দ');
+ $('#searchCount').textContent=raw?`“${raw}” খুঁজে ${list.length}টি ফলাফল`:'';
+ $('#grid').innerHTML=list.map(card).join('');
+ $('#empty').textContent=raw?`“${raw}” — কোনো শব্দ পাওয়া যায়নি। অন্য বানানে চেষ্টা করুন।`:'কোনো শব্দ পাওয়া যায়নি। অন্য বানানে চেষ্টা করুন।';
+ $('#empty').hidden=list.length>0;
+ if(document.activeElement===$('#search'))renderSuggestions(list,raw);}
 window.toggleFav=(id,btn)=>{favs.has(id)?favs.delete(id):favs.add(id);localStorage.setItem('bangla-buli-favs',JSON.stringify([...favs]));btn.classList.toggle('on');if(favOnly)load();};
 window.shareWord=async id=>{const w=allWords.find(x=>x.id===id)||await api('/api/words/'+id);const text=`${w.word} (${w.region}) — বইয়ের অর্থ: ${w.meaning}`;
  if(navigator.share)await navigator.share({title:'বাংলা বুলি',text,url:location.href});else{await navigator.clipboard.writeText(text+' '+location.href);alert('কপি হয়েছে');}};
@@ -22,7 +44,18 @@ window.openWord=async id=>{const w=await api('/api/words/'+id);
  <h3>অন্য অঞ্চলে একই অর্থ</h3>${w.sameMeaning.map(x=>`<p><b>${esc(x.word)}</b> — ${esc(x.region)}</p>`).join('')||'<p>নেই</p>'}`;
  $('#modal').hidden=false;};
 $('#closeModal').onclick=()=>$('#modal').hidden=true;$('#modal').onclick=e=>{if(e.target.id==='modal')$('#modal').hidden=true;};
-let timer;$('#search').oninput=()=>{clearTimeout(timer);timer=setTimeout(load,250);};$('#searchBtn').onclick=load;
+let timer;$('#search').oninput=()=>{clearTimeout(timer);timer=setTimeout(load,250);};
+async function submitSearch(){hideSuggestions();await load();hideSuggestions();scrollToResults();}
+$('#searchBtn').onclick=submitSearch;
+$('#search').onkeydown=e=>{
+ if(e.key==='ArrowDown'){e.preventDefault();setActiveSuggestion(activeSuggestion+1);}
+ else if(e.key==='ArrowUp'){e.preventDefault();setActiveSuggestion(activeSuggestion-1);}
+ else if(e.key==='Escape'){hideSuggestions();}
+ else if(e.key==='Enter'){e.preventDefault();clearTimeout(timer);
+  if(activeSuggestion>=0&&suggestions[activeSuggestion])selectSuggestion(suggestions[activeSuggestion]);
+  else submitSearch();}};
+$('#search').onfocus=()=>{if($('#search').value.trim())load();};
+document.addEventListener('click',e=>{if(!e.target.closest('.searchwrap'))hideSuggestions();});
 $('#favOnly').onclick=()=>{favOnly=!favOnly;$('#favOnly').classList.toggle('fav',favOnly);load();};
 function chips(el,items,cb){el.innerHTML='<button class="chip active">সব</button>'+items.map(([k,v])=>`<button class="chip" data-v="${esc(k)}">${esc(k)} (${v})</button>`).join('');
  el.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{el.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');cb(b.dataset.v||'');load();});}
