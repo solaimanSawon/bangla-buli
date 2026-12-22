@@ -1,7 +1,8 @@
-const assert=require('assert');const {search,reverse,paginate,words}=require('../server');
+const assert=require('assert');const {search,reverse,paginate,words,dialectWords,indigenousWords}=require('../server');
 let n=0;const t=(name,fn)=>{fn();n++;console.log('ok',name);};
-t('dataset size',()=>assert(words.length>=250));
-t('regions 11',()=>assert.strictEqual(new Set(words.map(w=>w.region)).size,11));
+t('dataset size 1200+',()=>assert(words.length>=1200));
+t('regions 11',()=>assert.strictEqual(new Set(dialectWords.map(w=>w.region)).size,11));
+t('indigenous languages',()=>{assert(indigenousWords.length>=200);assert(new Set(indigenousWords.map(w=>w.language)).size>=5);assert(indigenousWords.every(w=>w.type==='indigenous'&&w.language));});
 t('search bangla word',()=>assert(search('কিতা').length>=2));
 t('search meaning',()=>assert(search('পানি').length>=10));
 t('search banglish',()=>assert(search('kita').length>=2));

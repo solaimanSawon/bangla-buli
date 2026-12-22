@@ -1,11 +1,11 @@
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 window.addEventListener('load',()=>{if(!location.hash)window.scrollTo(0,0);});
-const $=s=>document.querySelector(s);let region='',category='',favOnly=false,allWords=[],mode='forward';const PAGE_SIZE=24;let shownWords=[],totalWords=0;
+const $=s=>document.querySelector(s);let region='',category='',favOnly=false,allWords=[],mode='forward',wordType='dialect',statsData=null;const PAGE_SIZE=24;let shownWords=[],totalWords=0;
 const favs=new Set(JSON.parse(localStorage.getItem('bangla-buli-favs')||'[]'));
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 async function api(p){const r=await fetch(p);return r.json();}
 function card(w){return `<article class="card"><div class="word">${esc(w.word)}</div><div class="roman">${esc(w.roman)}</div>
-<div class="meaning">বইয়ের অর্থ: ${esc(w.meaning)}</div><p><span class="badge">${esc(w.region)}</span><span class="badge">${esc(w.category)}</span></p>
+<div class="meaning">বইয়ের অর্থ: ${esc(w.meaning)}</div><p><span class="badge">${esc(w.type==='indigenous'?w.language+' ভাষা':w.region)}</span><span class="badge">${esc(w.category)}</span></p>
 <p class="meta">${esc(w.example)}<br>${esc(w.exampleStandard)}</p>
 <div class="actions"><button onclick="openWord(${w.id})">বিস্তারিত</button>
 <button class="fav ${favs.has(w.id)?'on':''}" onclick="toggleFav(${w.id},this)">★</button>
@@ -48,7 +48,7 @@ async function load(append=false){const raw=$('#search').value.trim(),q=encodeUR
   return;}
  const offset=append?shownWords.length:0;
  const ids=favOnly?`&ids=${encodeURIComponent([...favs].join(','))}`:'';
- const d=await api(`/api/words?q=${q}&region=${encodeURIComponent(region)}&category=${encodeURIComponent(category)}${ids}&limit=${PAGE_SIZE}&offset=${offset}`);
+ const d=await api(`/api/words?q=${q}&region=${encodeURIComponent(region)}&category=${encodeURIComponent(category)}${raw?'':`&type=${wordType}`}${ids}&limit=${PAGE_SIZE}&offset=${offset}`);
  if(seq!==loadSeq)return;
  shownWords=append?[...shownWords,...d.words]:d.words;
  totalWords=d.total;allWords=shownWords;const list=shownWords;
@@ -125,9 +125,19 @@ $('#favOnly').onclick=()=>{favOnly=!favOnly;$('#favOnly').classList.toggle('fav'
 $('#showMore').onclick=()=>load(true);
 function chips(el,items,cb){el.innerHTML='<button class="chip active">সব</button>'+items.map(([k,v])=>`<button class="chip" data-v="${esc(k)}">${esc(k)} (${v})</button>`).join('');
  el.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{el.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');cb(b.dataset.v||'');load();});}
-async function init(){const s=await api('/api/stats');
- $('#stats').innerHTML=`<div class="stat"><b>${s.total}</b>শব্দ</div><div class="stat"><b>${Object.keys(s.regions).length}</b>অঞ্চল</div><div class="stat"><b>${s.meanings}</b>বইয়ের অর্থ</div>`;
- chips($('#regions'),Object.entries(s.regions),v=>region=v);chips($('#categories'),Object.entries(s.categories),v=>category=v);
+function renderChips(){const s=statsData;
+ chips($('#regions'),Object.entries(wordType==='indigenous'?s.languages:s.regions),v=>region=v);
+ chips($('#categories'),Object.entries(s.categories),v=>category=v);}
+function setType(t){wordType=t;region='';category='';
+ $('#typeDialect').classList.toggle('active',t==='dialect');
+ $('#typeIndigenous').classList.toggle('active',t==='indigenous');
+ $('#indigenousIntro').hidden=t!=='indigenous';renderChips();load();}
+async function init(){const s=await api('/api/stats');statsData=s;
+ $('#stats').innerHTML=`<div class="stat"><b>${s.total}</b>শব্দ</div><div class="stat"><b>${Object.keys(s.regions).length}</b>অঞ্চল</div><div class="stat"><b>${Object.keys(s.languages||{}).length}</b>আদিবাসী ভাষা</div><div class="stat"><b>${s.meanings}</b>বইয়ের অর্থ</div>`;
+ renderChips();
+ $('#typeDialect').onclick=()=>setType('dialect');
+ $('#typeIndigenous').onclick=()=>setType('indigenous');
+ $('#navIndigenous').onclick=()=>setType('indigenous');
  $('#reverseRegion').innerHTML='<option value="">সব অঞ্চল</option>'+Object.keys(s.regions).map(r=>`<option>${esc(r)}</option>`).join('');
  const wod=await api('/api/word-of-day');$('#wod').innerHTML=`<div class="tag">আজকের শব্দ</div><div class="word">${esc(wod.word)}</div><div>${esc(wod.region)} — বইয়ের অর্থ: <b>${esc(wod.meaning)}</b></div>`;
  const cmp=await api('/api/compare');$('#meaningSelect').innerHTML=cmp.groups.map(g=>`<option>${esc(g.meaning)}</option>`).join('');

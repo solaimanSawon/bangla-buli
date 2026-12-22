@@ -1,0 +1,2482 @@
+[
+ {
+  "word": "গম আছনি",
+  "roman": "gom achoni",
+  "language": "চাকমা",
+  "meaning": "কেমন আছো?",
+  "category": "অভিবাদন",
+  "example": "গম আছনি?",
+  "exampleStandard": "কেমন আছো?",
+  "pronunciation": "gom achoni"
+ },
+ {
+  "word": "গম আছং",
+  "roman": "gom achong",
+  "language": "চাকমা",
+  "meaning": "ভালো আছি",
+  "category": "অভিবাদন",
+  "example": "গম আছং।",
+  "exampleStandard": "ভালো আছি।",
+  "pronunciation": "gom achong"
+ },
+ {
+  "word": "ধন্যবাদ",
+  "roman": "dhonnobad",
+  "language": "চাকমা",
+  "meaning": "ধন্যবাদ",
+  "category": "অভিবাদন",
+  "example": "ধন্যবাদ।",
+  "exampleStandard": "ধন্যবাদ।",
+  "pronunciation": "dhonnobad"
+ },
+ {
+  "word": "মুই",
+  "roman": "mui",
+  "language": "চাকমা",
+  "meaning": "আমি",
+  "category": "সর্বনাম",
+  "example": "মুই গম আছং।",
+  "exampleStandard": "আমি ভালো আছি।",
+  "pronunciation": "mui"
+ },
+ {
+  "word": "তুই",
+  "roman": "tui",
+  "language": "চাকমা",
+  "meaning": "তুমি",
+  "category": "সর্বনাম",
+  "example": "তুই গম আছনি?",
+  "exampleStandard": "তুমি কেমন আছো?",
+  "pronunciation": "tui"
+ },
+ {
+  "word": "তে",
+  "roman": "te",
+  "language": "চাকমা",
+  "meaning": "সে",
+  "category": "সর্বনাম",
+  "example": "‘তে’ মানে সে।",
+  "exampleStandard": "‘তে’ শব্দের অর্থ সে।",
+  "pronunciation": "te"
+ },
+ {
+  "word": "আমি",
+  "roman": "ami",
+  "language": "চাকমা",
+  "meaning": "আমরা",
+  "category": "সর্বনাম",
+  "example": "‘আমি’ মানে আমরা।",
+  "exampleStandard": "‘আমি’ শব্দের অর্থ আমরা।",
+  "pronunciation": "ami"
+ },
+ {
+  "word": "তুমি",
+  "roman": "tumi",
+  "language": "চাকমা",
+  "meaning": "তোমরা",
+  "category": "সর্বনাম",
+  "example": "‘তুমি’ মানে তোমরা।",
+  "exampleStandard": "‘তুমি’ শব্দের অর্থ তোমরা।",
+  "pronunciation": "tumi"
+ },
+ {
+  "word": "তারা",
+  "roman": "tara",
+  "language": "চাকমা",
+  "meaning": "তারা",
+  "category": "সর্বনাম",
+  "example": "‘তারা’ মানে তারা।",
+  "exampleStandard": "‘তারা’ শব্দের অর্থ তারা।",
+  "pronunciation": "tara"
+ },
+ {
+  "word": "এক",
+  "roman": "ek",
+  "language": "চাকমা",
+  "meaning": "এক",
+  "category": "সংখ্যা",
+  "example": "‘এক’ মানে এক।",
+  "exampleStandard": "‘এক’ শব্দের অর্থ এক।",
+  "pronunciation": "ek"
+ },
+ {
+  "word": "দুই",
+  "roman": "dui",
+  "language": "চাকমা",
+  "meaning": "দুই",
+  "category": "সংখ্যা",
+  "example": "‘দুই’ মানে দুই।",
+  "exampleStandard": "‘দুই’ শব্দের অর্থ দুই।",
+  "pronunciation": "dui"
+ },
+ {
+  "word": "তিন",
+  "roman": "tin",
+  "language": "চাকমা",
+  "meaning": "তিন",
+  "category": "সংখ্যা",
+  "example": "‘তিন’ মানে তিন।",
+  "exampleStandard": "‘তিন’ শব্দের অর্থ তিন।",
+  "pronunciation": "tin"
+ },
+ {
+  "word": "চার",
+  "roman": "char",
+  "language": "চাকমা",
+  "meaning": "চার",
+  "category": "সংখ্যা",
+  "example": "‘চার’ মানে চার।",
+  "exampleStandard": "‘চার’ শব্দের অর্থ চার।",
+  "pronunciation": "char"
+ },
+ {
+  "word": "পাঁচ",
+  "roman": "panch",
+  "language": "চাকমা",
+  "meaning": "পাঁচ",
+  "category": "সংখ্যা",
+  "example": "‘পাঁচ’ মানে পাঁচ।",
+  "exampleStandard": "‘পাঁচ’ শব্দের অর্থ পাঁচ।",
+  "pronunciation": "panch"
+ },
+ {
+  "word": "ছয়",
+  "roman": "chhoy",
+  "language": "চাকমা",
+  "meaning": "ছয়",
+  "category": "সংখ্যা",
+  "example": "‘ছয়’ মানে ছয়।",
+  "exampleStandard": "‘ছয়’ শব্দের অর্থ ছয়।",
+  "pronunciation": "chhoy"
+ },
+ {
+  "word": "সাত",
+  "roman": "sat",
+  "language": "চাকমা",
+  "meaning": "সাত",
+  "category": "সংখ্যা",
+  "example": "‘সাত’ মানে সাত।",
+  "exampleStandard": "‘সাত’ শব্দের অর্থ সাত।",
+  "pronunciation": "sat"
+ },
+ {
+  "word": "আট",
+  "roman": "at",
+  "language": "চাকমা",
+  "meaning": "আট",
+  "category": "সংখ্যা",
+  "example": "‘আট’ মানে আট।",
+  "exampleStandard": "‘আট’ শব্দের অর্থ আট।",
+  "pronunciation": "at"
+ },
+ {
+  "word": "নয়",
+  "roman": "noy",
+  "language": "চাকমা",
+  "meaning": "নয়",
+  "category": "সংখ্যা",
+  "example": "‘নয়’ মানে নয়।",
+  "exampleStandard": "‘নয়’ শব্দের অর্থ নয়।",
+  "pronunciation": "noy"
+ },
+ {
+  "word": "দশ",
+  "roman": "dosh",
+  "language": "চাকমা",
+  "meaning": "দশ",
+  "category": "সংখ্যা",
+  "example": "‘দশ’ মানে দশ।",
+  "exampleStandard": "‘দশ’ শব্দের অর্থ দশ।",
+  "pronunciation": "dosh"
+ },
+ {
+  "word": "বাবা",
+  "roman": "baba",
+  "language": "চাকমা",
+  "meaning": "বাবা",
+  "category": "পরিবার",
+  "example": "ইয়ান বাবা।",
+  "exampleStandard": "এটা বাবা।",
+  "pronunciation": "baba"
+ },
+ {
+  "word": "মা",
+  "roman": "ma",
+  "language": "চাকমা",
+  "meaning": "মা",
+  "category": "পরিবার",
+  "example": "ইয়ান মা।",
+  "exampleStandard": "এটা মা।",
+  "pronunciation": "ma"
+ },
+ {
+  "word": "ভেই",
+  "roman": "bhei",
+  "language": "চাকমা",
+  "meaning": "ভাই",
+  "category": "পরিবার",
+  "example": "ইয়ান ভেই।",
+  "exampleStandard": "এটা ভাই।",
+  "pronunciation": "bhei"
+ },
+ {
+  "word": "বোন",
+  "roman": "bon",
+  "language": "চাকমা",
+  "meaning": "বোন",
+  "category": "পরিবার",
+  "example": "ইয়ান বোন।",
+  "exampleStandard": "এটা বোন।",
+  "pronunciation": "bon"
+ },
+ {
+  "word": "পুয়া",
+  "roman": "pua",
+  "language": "চাকমা",
+  "meaning": "ছেলে",
+  "category": "পরিবার",
+  "example": "ইয়ান পুয়া।",
+  "exampleStandard": "এটা ছেলে।",
+  "pronunciation": "pua"
+ },
+ {
+  "word": "ঝি",
+  "roman": "jhi",
+  "language": "চাকমা",
+  "meaning": "মেয়ে",
+  "category": "পরিবার",
+  "example": "ইয়ান ঝি।",
+  "exampleStandard": "এটা মেয়ে।",
+  "pronunciation": "jhi"
+ },
+ {
+  "word": "ভাত",
+  "roman": "bhat",
+  "language": "চাকমা",
+  "meaning": "ভাত",
+  "category": "খাবার",
+  "example": "ইয়ান ভাত।",
+  "exampleStandard": "এটা ভাত।",
+  "pronunciation": "bhat"
+ },
+ {
+  "word": "পানি",
+  "roman": "pani",
+  "language": "চাকমা",
+  "meaning": "পানি",
+  "category": "খাবার",
+  "example": "ইয়ান পানি।",
+  "exampleStandard": "এটা পানি।",
+  "pronunciation": "pani"
+ },
+ {
+  "word": "মাছ",
+  "roman": "mach",
+  "language": "চাকমা",
+  "meaning": "মাছ",
+  "category": "খাবার",
+  "example": "ইয়ান মাছ।",
+  "exampleStandard": "এটা মাছ।",
+  "pronunciation": "mach"
+ },
+ {
+  "word": "মাংস",
+  "roman": "mangso",
+  "language": "চাকমা",
+  "meaning": "মাংস",
+  "category": "খাবার",
+  "example": "ইয়ান মাংস।",
+  "exampleStandard": "এটা মাংস।",
+  "pronunciation": "mangso"
+ },
+ {
+  "word": "ডিম",
+  "roman": "dim",
+  "language": "চাকমা",
+  "meaning": "ডিম",
+  "category": "খাবার",
+  "example": "ইয়ান ডিম।",
+  "exampleStandard": "এটা ডিম।",
+  "pronunciation": "dim"
+ },
+ {
+  "word": "নুন",
+  "roman": "nun",
+  "language": "চাকমা",
+  "meaning": "লবণ",
+  "category": "খাবার",
+  "example": "ইয়ান নুন।",
+  "exampleStandard": "এটা লবণ।",
+  "pronunciation": "nun"
+ },
+ {
+  "word": "গাছ",
+  "roman": "gach",
+  "language": "চাকমা",
+  "meaning": "গাছ",
+  "category": "প্রকৃতি",
+  "example": "ইয়ান গাছ।",
+  "exampleStandard": "এটা গাছ।",
+  "pronunciation": "gach"
+ },
+ {
+  "word": "ফুল",
+  "roman": "phul",
+  "language": "চাকমা",
+  "meaning": "ফুল",
+  "category": "প্রকৃতি",
+  "example": "ইয়ান ফুল।",
+  "exampleStandard": "এটা ফুল।",
+  "pronunciation": "phul"
+ },
+ {
+  "word": "গাঙ",
+  "roman": "gang",
+  "language": "চাকমা",
+  "meaning": "নদী",
+  "category": "প্রকৃতি",
+  "example": "ইয়ান গাঙ।",
+  "exampleStandard": "এটা নদী।",
+  "pronunciation": "gang"
+ },
+ {
+  "word": "পাহাড়",
+  "roman": "pahar",
+  "language": "চাকমা",
+  "meaning": "পাহাড়",
+  "category": "প্রকৃতি",
+  "example": "ইয়ান পাহাড়।",
+  "exampleStandard": "এটা পাহাড়।",
+  "pronunciation": "pahar"
+ },
+ {
+  "word": "বেল",
+  "roman": "bel",
+  "language": "চাকমা",
+  "meaning": "সূর্য",
+  "category": "প্রকৃতি",
+  "example": "ইয়ান বেল।",
+  "exampleStandard": "এটা সূর্য।",
+  "pronunciation": "bel"
+ },
+ {
+  "word": "ঘর",
+  "roman": "ghar",
+  "language": "চাকমা",
+  "meaning": "ঘর",
+  "category": "ঘরবাড়ি",
+  "example": "ইয়ান ঘর।",
+  "exampleStandard": "এটা ঘর।",
+  "pronunciation": "ghar"
+ },
+ {
+  "word": "আদাম",
+  "roman": "adam",
+  "language": "চাকমা",
+  "meaning": "গ্রাম",
+  "category": "ঘরবাড়ি",
+  "example": "ইয়ান আদাম।",
+  "exampleStandard": "এটা গ্রাম।",
+  "pronunciation": "adam"
+ },
+ {
+  "word": "মাথা",
+  "roman": "matha",
+  "language": "চাকমা",
+  "meaning": "মাথা",
+  "category": "শরীর",
+  "example": "ইয়ান মাথা।",
+  "exampleStandard": "এটা মাথা।",
+  "pronunciation": "matha"
+ },
+ {
+  "word": "চোগ",
+  "roman": "chog",
+  "language": "চাকমা",
+  "meaning": "চোখ",
+  "category": "শরীর",
+  "example": "ইয়ান চোগ।",
+  "exampleStandard": "এটা চোখ।",
+  "pronunciation": "chog"
+ },
+ {
+  "word": "ঠেঙ",
+  "roman": "theng",
+  "language": "চাকমা",
+  "meaning": "পা",
+  "category": "শরীর",
+  "example": "ইয়ান ঠেঙ।",
+  "exampleStandard": "এটা পা।",
+  "pronunciation": "theng"
+ },
+ {
+  "word": "মিঙ্গালাবা",
+  "roman": "mingalaba",
+  "language": "মারমা",
+  "meaning": "নমস্কার / শুভেচ্ছা",
+  "category": "অভিবাদন",
+  "example": "মিঙ্গালাবা।",
+  "exampleStandard": "নমস্কার / শুভেচ্ছা।",
+  "pronunciation": "mingalaba"
+ },
+ {
+  "word": "নে কাউং লা",
+  "roman": "ne kaung la",
+  "language": "মারমা",
+  "meaning": "কেমন আছো?",
+  "category": "অভিবাদন",
+  "example": "নে কাউং লা?",
+  "exampleStandard": "কেমন আছো?",
+  "pronunciation": "ne kaung la"
+ },
+ {
+  "word": "ক্যে জু তিন বারে",
+  "roman": "kye zu tin bare",
+  "language": "মারমা",
+  "meaning": "ধন্যবাদ",
+  "category": "অভিবাদন",
+  "example": "ক্যে জু তিন বারে।",
+  "exampleStandard": "ধন্যবাদ।",
+  "pronunciation": "kye zu tin bare"
+ },
+ {
+  "word": "ঙা",
+  "roman": "nga",
+  "language": "মারমা",
+  "meaning": "আমি",
+  "category": "সর্বনাম",
+  "example": "‘ঙা’ মানে আমি।",
+  "exampleStandard": "‘ঙা’ শব্দের অর্থ আমি।",
+  "pronunciation": "nga"
+ },
+ {
+  "word": "নাং",
+  "roman": "nang",
+  "language": "মারমা",
+  "meaning": "তুমি",
+  "category": "সর্বনাম",
+  "example": "‘নাং’ মানে তুমি।",
+  "exampleStandard": "‘নাং’ শব্দের অর্থ তুমি।",
+  "pronunciation": "nang"
+ },
+ {
+  "word": "থু",
+  "roman": "thu",
+  "language": "মারমা",
+  "meaning": "সে",
+  "category": "সর্বনাম",
+  "example": "‘থু’ মানে সে।",
+  "exampleStandard": "‘থু’ শব্দের অর্থ সে।",
+  "pronunciation": "thu"
+ },
+ {
+  "word": "ঙাদো",
+  "roman": "ngado",
+  "language": "মারমা",
+  "meaning": "আমরা",
+  "category": "সর্বনাম",
+  "example": "‘ঙাদো’ মানে আমরা।",
+  "exampleStandard": "‘ঙাদো’ শব্দের অর্থ আমরা।",
+  "pronunciation": "ngado"
+ },
+ {
+  "word": "নাংদো",
+  "roman": "nangdo",
+  "language": "মারমা",
+  "meaning": "তোমরা",
+  "category": "সর্বনাম",
+  "example": "‘নাংদো’ মানে তোমরা।",
+  "exampleStandard": "‘নাংদো’ শব্দের অর্থ তোমরা।",
+  "pronunciation": "nangdo"
+ },
+ {
+  "word": "থুদো",
+  "roman": "thudo",
+  "language": "মারমা",
+  "meaning": "তারা",
+  "category": "সর্বনাম",
+  "example": "‘থুদো’ মানে তারা।",
+  "exampleStandard": "‘থুদো’ শব্দের অর্থ তারা।",
+  "pronunciation": "thudo"
+ },
+ {
+  "word": "তাইক",
+  "roman": "taik",
+  "language": "মারমা",
+  "meaning": "এক",
+  "category": "সংখ্যা",
+  "example": "‘তাইক’ মানে এক।",
+  "exampleStandard": "‘তাইক’ শব্দের অর্থ এক।",
+  "pronunciation": "taik"
+ },
+ {
+  "word": "হ্নাইক",
+  "roman": "hnaik",
+  "language": "মারমা",
+  "meaning": "দুই",
+  "category": "সংখ্যা",
+  "example": "‘হ্নাইক’ মানে দুই।",
+  "exampleStandard": "‘হ্নাইক’ শব্দের অর্থ দুই।",
+  "pronunciation": "hnaik"
+ },
+ {
+  "word": "থুং",
+  "roman": "thung",
+  "language": "মারমা",
+  "meaning": "তিন",
+  "category": "সংখ্যা",
+  "example": "‘থুং’ মানে তিন।",
+  "exampleStandard": "‘থুং’ শব্দের অর্থ তিন।",
+  "pronunciation": "thung"
+ },
+ {
+  "word": "লি",
+  "roman": "li",
+  "language": "মারমা",
+  "meaning": "চার",
+  "category": "সংখ্যা",
+  "example": "‘লি’ মানে চার।",
+  "exampleStandard": "‘লি’ শব্দের অর্থ চার।",
+  "pronunciation": "li"
+ },
+ {
+  "word": "ঙা",
+  "roman": "nga",
+  "language": "মারমা",
+  "meaning": "পাঁচ",
+  "category": "সংখ্যা",
+  "example": "‘ঙা’ মানে পাঁচ।",
+  "exampleStandard": "‘ঙা’ শব্দের অর্থ পাঁচ।",
+  "pronunciation": "nga"
+ },
+ {
+  "word": "চৌক",
+  "roman": "chouk",
+  "language": "মারমা",
+  "meaning": "ছয়",
+  "category": "সংখ্যা",
+  "example": "‘চৌক’ মানে ছয়।",
+  "exampleStandard": "‘চৌক’ শব্দের অর্থ ছয়।",
+  "pronunciation": "chouk"
+ },
+ {
+  "word": "খুনহ্নাইক",
+  "roman": "khunhnaik",
+  "language": "মারমা",
+  "meaning": "সাত",
+  "category": "সংখ্যা",
+  "example": "‘খুনহ্নাইক’ মানে সাত।",
+  "exampleStandard": "‘খুনহ্নাইক’ শব্দের অর্থ সাত।",
+  "pronunciation": "khunhnaik"
+ },
+ {
+  "word": "শাইত",
+  "roman": "shait",
+  "language": "মারমা",
+  "meaning": "আট",
+  "category": "সংখ্যা",
+  "example": "‘শাইত’ মানে আট।",
+  "exampleStandard": "‘শাইত’ শব্দের অর্থ আট।",
+  "pronunciation": "shait"
+ },
+ {
+  "word": "কুই",
+  "roman": "kui",
+  "language": "মারমা",
+  "meaning": "নয়",
+  "category": "সংখ্যা",
+  "example": "‘কুই’ মানে নয়।",
+  "exampleStandard": "‘কুই’ শব্দের অর্থ নয়।",
+  "pronunciation": "kui"
+ },
+ {
+  "word": "তাসেই",
+  "roman": "tasei",
+  "language": "মারমা",
+  "meaning": "দশ",
+  "category": "সংখ্যা",
+  "example": "‘তাসেই’ মানে দশ।",
+  "exampleStandard": "‘তাসেই’ শব্দের অর্থ দশ।",
+  "pronunciation": "tasei"
+ },
+ {
+  "word": "আফা",
+  "roman": "apha",
+  "language": "মারমা",
+  "meaning": "বাবা",
+  "category": "পরিবার",
+  "example": "‘আফা’ মানে বাবা।",
+  "exampleStandard": "‘আফা’ শব্দের অর্থ বাবা।",
+  "pronunciation": "apha"
+ },
+ {
+  "word": "আমে",
+  "roman": "ame",
+  "language": "মারমা",
+  "meaning": "মা",
+  "category": "পরিবার",
+  "example": "‘আমে’ মানে মা।",
+  "exampleStandard": "‘আমে’ শব্দের অর্থ মা।",
+  "pronunciation": "ame"
+ },
+ {
+  "word": "আকো",
+  "roman": "ako",
+  "language": "মারমা",
+  "meaning": "বড় ভাই",
+  "category": "পরিবার",
+  "example": "‘আকো’ মানে বড় ভাই।",
+  "exampleStandard": "‘আকো’ শব্দের অর্থ বড় ভাই।",
+  "pronunciation": "ako"
+ },
+ {
+  "word": "আমা",
+  "roman": "ama",
+  "language": "মারমা",
+  "meaning": "বড় বোন",
+  "category": "পরিবার",
+  "example": "‘আমা’ মানে বড় বোন।",
+  "exampleStandard": "‘আমা’ শব্দের অর্থ বড় বোন।",
+  "pronunciation": "ama"
+ },
+ {
+  "word": "তা",
+  "roman": "tha",
+  "language": "মারমা",
+  "meaning": "ছেলে",
+  "category": "পরিবার",
+  "example": "‘তা’ মানে ছেলে।",
+  "exampleStandard": "‘তা’ শব্দের অর্থ ছেলে।",
+  "pronunciation": "tha"
+ },
+ {
+  "word": "তামি",
+  "roman": "thami",
+  "language": "মারমা",
+  "meaning": "মেয়ে",
+  "category": "পরিবার",
+  "example": "‘তামি’ মানে মেয়ে।",
+  "exampleStandard": "‘তামি’ শব্দের অর্থ মেয়ে।",
+  "pronunciation": "thami"
+ },
+ {
+  "word": "থামিন",
+  "roman": "thamin",
+  "language": "মারমা",
+  "meaning": "ভাত",
+  "category": "খাবার",
+  "example": "‘থামিন’ মানে ভাত।",
+  "exampleStandard": "‘থামিন’ শব্দের অর্থ ভাত।",
+  "pronunciation": "thamin"
+ },
+ {
+  "word": "রে",
+  "roman": "re",
+  "language": "মারমা",
+  "meaning": "পানি",
+  "category": "খাবার",
+  "example": "‘রে’ মানে পানি।",
+  "exampleStandard": "‘রে’ শব্দের অর্থ পানি।",
+  "pronunciation": "re"
+ },
+ {
+  "word": "ঙা",
+  "roman": "nga",
+  "language": "মারমা",
+  "meaning": "মাছ",
+  "category": "খাবার",
+  "example": "‘ঙা’ মানে মাছ।",
+  "exampleStandard": "‘ঙা’ শব্দের অর্থ মাছ।",
+  "pronunciation": "nga"
+ },
+ {
+  "word": "আথা",
+  "roman": "atha",
+  "language": "মারমা",
+  "meaning": "মাংস",
+  "category": "খাবার",
+  "example": "‘আথা’ মানে মাংস।",
+  "exampleStandard": "‘আথা’ শব্দের অর্থ মাংস।",
+  "pronunciation": "atha"
+ },
+ {
+  "word": "কিয়ে উ",
+  "roman": "kye u",
+  "language": "মারমা",
+  "meaning": "ডিম",
+  "category": "খাবার",
+  "example": "‘কিয়ে উ’ মানে ডিম।",
+  "exampleStandard": "‘কিয়ে উ’ শব্দের অর্থ ডিম।",
+  "pronunciation": "kye u"
+ },
+ {
+  "word": "সা",
+  "roman": "sa",
+  "language": "মারমা",
+  "meaning": "লবণ",
+  "category": "খাবার",
+  "example": "‘সা’ মানে লবণ।",
+  "exampleStandard": "‘সা’ শব্দের অর্থ লবণ।",
+  "pronunciation": "sa"
+ },
+ {
+  "word": "থিকপিন",
+  "roman": "thikpin",
+  "language": "মারমা",
+  "meaning": "গাছ",
+  "category": "প্রকৃতি",
+  "example": "‘থিকপিন’ মানে গাছ।",
+  "exampleStandard": "‘থিকপিন’ শব্দের অর্থ গাছ।",
+  "pronunciation": "thikpin"
+ },
+ {
+  "word": "পান",
+  "roman": "pan",
+  "language": "মারমা",
+  "meaning": "ফুল",
+  "category": "প্রকৃতি",
+  "example": "‘পান’ মানে ফুল।",
+  "exampleStandard": "‘পান’ শব্দের অর্থ ফুল।",
+  "pronunciation": "pan"
+ },
+ {
+  "word": "ম্রি",
+  "roman": "mri",
+  "language": "মারমা",
+  "meaning": "নদী",
+  "category": "প্রকৃতি",
+  "example": "‘ম্রি’ মানে নদী।",
+  "exampleStandard": "‘ম্রি’ শব্দের অর্থ নদী।",
+  "pronunciation": "mri"
+ },
+ {
+  "word": "তং",
+  "roman": "tong",
+  "language": "মারমা",
+  "meaning": "পাহাড়",
+  "category": "প্রকৃতি",
+  "example": "‘তং’ মানে পাহাড়।",
+  "exampleStandard": "‘তং’ শব্দের অর্থ পাহাড়।",
+  "pronunciation": "tong"
+ },
+ {
+  "word": "নি",
+  "roman": "ni",
+  "language": "মারমা",
+  "meaning": "সূর্য",
+  "category": "প্রকৃতি",
+  "example": "‘নি’ মানে সূর্য।",
+  "exampleStandard": "‘নি’ শব্দের অর্থ সূর্য।",
+  "pronunciation": "ni"
+ },
+ {
+  "word": "আইং",
+  "roman": "aing",
+  "language": "মারমা",
+  "meaning": "ঘর",
+  "category": "ঘরবাড়ি",
+  "example": "‘আইং’ মানে ঘর।",
+  "exampleStandard": "‘আইং’ শব্দের অর্থ ঘর।",
+  "pronunciation": "aing"
+ },
+ {
+  "word": "রোয়া",
+  "roman": "roa",
+  "language": "মারমা",
+  "meaning": "গ্রাম",
+  "category": "ঘরবাড়ি",
+  "example": "‘রোয়া’ মানে গ্রাম।",
+  "exampleStandard": "‘রোয়া’ শব্দের অর্থ গ্রাম।",
+  "pronunciation": "roa"
+ },
+ {
+  "word": "খাউং",
+  "roman": "khaung",
+  "language": "মারমা",
+  "meaning": "মাথা",
+  "category": "শরীর",
+  "example": "‘খাউং’ মানে মাথা।",
+  "exampleStandard": "‘খাউং’ শব্দের অর্থ মাথা।",
+  "pronunciation": "khaung"
+ },
+ {
+  "word": "ম্যাতসি",
+  "roman": "myatsi",
+  "language": "মারমা",
+  "meaning": "চোখ",
+  "category": "শরীর",
+  "example": "‘ম্যাতসি’ মানে চোখ।",
+  "exampleStandard": "‘ম্যাতসি’ শব্দের অর্থ চোখ।",
+  "pronunciation": "myatsi"
+ },
+ {
+  "word": "লাক",
+  "roman": "lak",
+  "language": "মারমা",
+  "meaning": "হাত",
+  "category": "শরীর",
+  "example": "‘লাক’ মানে হাত।",
+  "exampleStandard": "‘লাক’ শব্দের অর্থ হাত।",
+  "pronunciation": "lak"
+ },
+ {
+  "word": "খুলুমখা",
+  "roman": "khulumkha",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "নমস্কার",
+  "category": "অভিবাদন",
+  "example": "খুলুমখা।",
+  "exampleStandard": "নমস্কার।",
+  "pronunciation": "khulumkha"
+ },
+ {
+  "word": "বাহাই তঙ",
+  "roman": "bahai tong",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "কেমন আছো?",
+  "category": "অভিবাদন",
+  "example": "বাহাই তঙ?",
+  "exampleStandard": "কেমন আছো?",
+  "pronunciation": "bahai tong"
+ },
+ {
+  "word": "কাহাম তঙ",
+  "roman": "kaham tong",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "ভালো আছি",
+  "category": "অভিবাদন",
+  "example": "কাহাম তঙ।",
+  "exampleStandard": "ভালো আছি।",
+  "pronunciation": "kaham tong"
+ },
+ {
+  "word": "হামবাই",
+  "roman": "hambai",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "ধন্যবাদ",
+  "category": "অভিবাদন",
+  "example": "হামবাই।",
+  "exampleStandard": "ধন্যবাদ।",
+  "pronunciation": "hambai"
+ },
+ {
+  "word": "আঙ",
+  "roman": "ang",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "আমি",
+  "category": "সর্বনাম",
+  "example": "আঙ কাহাম তঙ।",
+  "exampleStandard": "আমি ভালো আছি।",
+  "pronunciation": "ang"
+ },
+ {
+  "word": "নুঙ",
+  "roman": "nung",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "তুমি",
+  "category": "সর্বনাম",
+  "example": "নুঙ বাহাই তঙ?",
+  "exampleStandard": "তুমি কেমন আছো?",
+  "pronunciation": "nung"
+ },
+ {
+  "word": "ব",
+  "roman": "bo",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "সে",
+  "category": "সর্বনাম",
+  "example": "‘ব’ মানে সে।",
+  "exampleStandard": "‘ব’ শব্দের অর্থ সে।",
+  "pronunciation": "bo"
+ },
+ {
+  "word": "চুঙ",
+  "roman": "chung",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "আমরা",
+  "category": "সর্বনাম",
+  "example": "‘চুঙ’ মানে আমরা।",
+  "exampleStandard": "‘চুঙ’ শব্দের অর্থ আমরা।",
+  "pronunciation": "chung"
+ },
+ {
+  "word": "নরক",
+  "roman": "norok",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "তোমরা",
+  "category": "সর্বনাম",
+  "example": "‘নরক’ মানে তোমরা।",
+  "exampleStandard": "‘নরক’ শব্দের অর্থ তোমরা।",
+  "pronunciation": "norok"
+ },
+ {
+  "word": "বরক",
+  "roman": "borok",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "তারা / মানুষ",
+  "category": "সর্বনাম",
+  "example": "‘বরক’ মানে তারা / মানুষ।",
+  "exampleStandard": "‘বরক’ শব্দের অর্থ তারা / মানুষ।",
+  "pronunciation": "borok"
+ },
+ {
+  "word": "সা",
+  "roman": "sa",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "এক",
+  "category": "সংখ্যা",
+  "example": "‘সা’ মানে এক।",
+  "exampleStandard": "‘সা’ শব্দের অর্থ এক।",
+  "pronunciation": "sa"
+ },
+ {
+  "word": "নুই",
+  "roman": "nui",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "দুই",
+  "category": "সংখ্যা",
+  "example": "‘নুই’ মানে দুই।",
+  "exampleStandard": "‘নুই’ শব্দের অর্থ দুই।",
+  "pronunciation": "nui"
+ },
+ {
+  "word": "থাম",
+  "roman": "tham",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "তিন",
+  "category": "সংখ্যা",
+  "example": "‘থাম’ মানে তিন।",
+  "exampleStandard": "‘থাম’ শব্দের অর্থ তিন।",
+  "pronunciation": "tham"
+ },
+ {
+  "word": "ব্রুই",
+  "roman": "brui",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "চার",
+  "category": "সংখ্যা",
+  "example": "‘ব্রুই’ মানে চার।",
+  "exampleStandard": "‘ব্রুই’ শব্দের অর্থ চার।",
+  "pronunciation": "brui"
+ },
+ {
+  "word": "বা",
+  "roman": "ba",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "পাঁচ",
+  "category": "সংখ্যা",
+  "example": "‘বা’ মানে পাঁচ।",
+  "exampleStandard": "‘বা’ শব্দের অর্থ পাঁচ।",
+  "pronunciation": "ba"
+ },
+ {
+  "word": "দক",
+  "roman": "dok",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "ছয়",
+  "category": "সংখ্যা",
+  "example": "‘দক’ মানে ছয়।",
+  "exampleStandard": "‘দক’ শব্দের অর্থ ছয়।",
+  "pronunciation": "dok"
+ },
+ {
+  "word": "স্নি",
+  "roman": "sni",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "সাত",
+  "category": "সংখ্যা",
+  "example": "‘স্নি’ মানে সাত।",
+  "exampleStandard": "‘স্নি’ শব্দের অর্থ সাত।",
+  "pronunciation": "sni"
+ },
+ {
+  "word": "চার",
+  "roman": "char",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "আট",
+  "category": "সংখ্যা",
+  "example": "‘চার’ মানে আট।",
+  "exampleStandard": "‘চার’ শব্দের অর্থ আট।",
+  "pronunciation": "char"
+ },
+ {
+  "word": "চুকু",
+  "roman": "chuku",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "নয়",
+  "category": "সংখ্যা",
+  "example": "‘চুকু’ মানে নয়।",
+  "exampleStandard": "‘চুকু’ শব্দের অর্থ নয়।",
+  "pronunciation": "chuku"
+ },
+ {
+  "word": "চি",
+  "roman": "chi",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "দশ",
+  "category": "সংখ্যা",
+  "example": "‘চি’ মানে দশ।",
+  "exampleStandard": "‘চি’ শব্দের অর্থ দশ।",
+  "pronunciation": "chi"
+ },
+ {
+  "word": "আফা",
+  "roman": "apha",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "বাবা",
+  "category": "পরিবার",
+  "example": "অমো আফা।",
+  "exampleStandard": "এটা বাবা।",
+  "pronunciation": "apha"
+ },
+ {
+  "word": "আমা",
+  "roman": "ama",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "মা",
+  "category": "পরিবার",
+  "example": "অমো আমা।",
+  "exampleStandard": "এটা মা।",
+  "pronunciation": "ama"
+ },
+ {
+  "word": "আতা",
+  "roman": "ata",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "বড় ভাই",
+  "category": "পরিবার",
+  "example": "অমো আতা।",
+  "exampleStandard": "এটা বড় ভাই।",
+  "pronunciation": "ata"
+ },
+ {
+  "word": "বাই",
+  "roman": "bai",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "বড় বোন",
+  "category": "পরিবার",
+  "example": "অমো বাই।",
+  "exampleStandard": "এটা বড় বোন।",
+  "pronunciation": "bai"
+ },
+ {
+  "word": "সাজলা",
+  "roman": "sajla",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "ছেলে",
+  "category": "পরিবার",
+  "example": "অমো সাজলা।",
+  "exampleStandard": "এটা ছেলে।",
+  "pronunciation": "sajla"
+ },
+ {
+  "word": "সাজুক",
+  "roman": "sajuk",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "মেয়ে",
+  "category": "পরিবার",
+  "example": "অমো সাজুক।",
+  "exampleStandard": "এটা মেয়ে।",
+  "pronunciation": "sajuk"
+ },
+ {
+  "word": "মাই",
+  "roman": "mai",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "ভাত",
+  "category": "খাবার",
+  "example": "অমো মাই।",
+  "exampleStandard": "এটা ভাত।",
+  "pronunciation": "mai"
+ },
+ {
+  "word": "তুই",
+  "roman": "tui",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "পানি",
+  "category": "খাবার",
+  "example": "অমো তুই।",
+  "exampleStandard": "এটা পানি।",
+  "pronunciation": "tui"
+ },
+ {
+  "word": "আহ",
+  "roman": "ah",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "মাছ",
+  "category": "খাবার",
+  "example": "অমো আহ।",
+  "exampleStandard": "এটা মাছ।",
+  "pronunciation": "ah"
+ },
+ {
+  "word": "মাহান",
+  "roman": "mahan",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "মাংস",
+  "category": "খাবার",
+  "example": "অমো মাহান।",
+  "exampleStandard": "এটা মাংস।",
+  "pronunciation": "mahan"
+ },
+ {
+  "word": "বতই",
+  "roman": "botoi",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "ডিম",
+  "category": "খাবার",
+  "example": "অমো বতই।",
+  "exampleStandard": "এটা ডিম।",
+  "pronunciation": "botoi"
+ },
+ {
+  "word": "সম",
+  "roman": "som",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "লবণ",
+  "category": "খাবার",
+  "example": "অমো সম।",
+  "exampleStandard": "এটা লবণ।",
+  "pronunciation": "som"
+ },
+ {
+  "word": "বুফাঙ",
+  "roman": "buphang",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "গাছ",
+  "category": "প্রকৃতি",
+  "example": "অমো বুফাঙ।",
+  "exampleStandard": "এটা গাছ।",
+  "pronunciation": "buphang"
+ },
+ {
+  "word": "খুম",
+  "roman": "khum",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "ফুল",
+  "category": "প্রকৃতি",
+  "example": "অমো খুম।",
+  "exampleStandard": "এটা ফুল।",
+  "pronunciation": "khum"
+ },
+ {
+  "word": "তুইমা",
+  "roman": "tuima",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "নদী",
+  "category": "প্রকৃতি",
+  "example": "অমো তুইমা।",
+  "exampleStandard": "এটা নদী।",
+  "pronunciation": "tuima"
+ },
+ {
+  "word": "হাথাই",
+  "roman": "hathai",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "পাহাড়",
+  "category": "প্রকৃতি",
+  "example": "অমো হাথাই।",
+  "exampleStandard": "এটা পাহাড়।",
+  "pronunciation": "hathai"
+ },
+ {
+  "word": "সাল",
+  "roman": "sal",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "সূর্য / দিন",
+  "category": "প্রকৃতি",
+  "example": "অমো সাল।",
+  "exampleStandard": "এটা সূর্য।",
+  "pronunciation": "sal"
+ },
+ {
+  "word": "নক",
+  "roman": "nok",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "ঘর",
+  "category": "ঘরবাড়ি",
+  "example": "অমো নক।",
+  "exampleStandard": "এটা ঘর।",
+  "pronunciation": "nok"
+ },
+ {
+  "word": "কামি",
+  "roman": "kami",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "গ্রাম",
+  "category": "ঘরবাড়ি",
+  "example": "অমো কামি।",
+  "exampleStandard": "এটা গ্রাম।",
+  "pronunciation": "kami"
+ },
+ {
+  "word": "বখরক",
+  "roman": "bokhorok",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "মাথা",
+  "category": "শরীর",
+  "example": "অমো বখরক।",
+  "exampleStandard": "এটা মাথা।",
+  "pronunciation": "bokhorok"
+ },
+ {
+  "word": "মকল",
+  "roman": "mokal",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "চোখ",
+  "category": "শরীর",
+  "example": "অমো মকল।",
+  "exampleStandard": "এটা চোখ।",
+  "pronunciation": "mokal"
+ },
+ {
+  "word": "ইয়াক",
+  "roman": "iyak",
+  "language": "ত্রিপুরা (ককবরক)",
+  "meaning": "হাত",
+  "category": "শরীর",
+  "example": "অমো ইয়াক।",
+  "exampleStandard": "এটা হাত।",
+  "pronunciation": "iyak"
+ },
+ {
+  "word": "জোহার",
+  "roman": "johar",
+  "language": "সাঁওতালি",
+  "meaning": "নমস্কার",
+  "category": "অভিবাদন",
+  "example": "জোহার।",
+  "exampleStandard": "নমস্কার।",
+  "pronunciation": "johar"
+ },
+ {
+  "word": "চেৎ লেকা মেনামা",
+  "roman": "chet leka menama",
+  "language": "সাঁওতালি",
+  "meaning": "কেমন আছো?",
+  "category": "অভিবাদন",
+  "example": "চেৎ লেকা মেনামা?",
+  "exampleStandard": "কেমন আছো?",
+  "pronunciation": "chet leka menama"
+ },
+ {
+  "word": "সারহাও",
+  "roman": "sarhao",
+  "language": "সাঁওতালি",
+  "meaning": "ধন্যবাদ",
+  "category": "অভিবাদন",
+  "example": "সারহাও।",
+  "exampleStandard": "ধন্যবাদ।",
+  "pronunciation": "sarhao"
+ },
+ {
+  "word": "ইঞ",
+  "roman": "in",
+  "language": "সাঁওতালি",
+  "meaning": "আমি",
+  "category": "সর্বনাম",
+  "example": "ইঞ ভাগি মেনাঞা।",
+  "exampleStandard": "আমি ভালো আছি।",
+  "pronunciation": "in"
+ },
+ {
+  "word": "আম",
+  "roman": "am",
+  "language": "সাঁওতালি",
+  "meaning": "তুমি",
+  "category": "সর্বনাম",
+  "example": "আম চেৎ লেকা মেনামা?",
+  "exampleStandard": "তুমি কেমন আছো?",
+  "pronunciation": "am"
+ },
+ {
+  "word": "উনি",
+  "roman": "uni",
+  "language": "সাঁওতালি",
+  "meaning": "সে",
+  "category": "সর্বনাম",
+  "example": "‘উনি’ মানে সে।",
+  "exampleStandard": "‘উনি’ শব্দের অর্থ সে।",
+  "pronunciation": "uni"
+ },
+ {
+  "word": "আবো",
+  "roman": "abo",
+  "language": "সাঁওতালি",
+  "meaning": "আমরা",
+  "category": "সর্বনাম",
+  "example": "‘আবো’ মানে আমরা।",
+  "exampleStandard": "‘আবো’ শব্দের অর্থ আমরা।",
+  "pronunciation": "abo"
+ },
+ {
+  "word": "আপে",
+  "roman": "ape",
+  "language": "সাঁওতালি",
+  "meaning": "তোমরা",
+  "category": "সর্বনাম",
+  "example": "‘আপে’ মানে তোমরা।",
+  "exampleStandard": "‘আপে’ শব্দের অর্থ তোমরা।",
+  "pronunciation": "ape"
+ },
+ {
+  "word": "ওনকো",
+  "roman": "onko",
+  "language": "সাঁওতালি",
+  "meaning": "তারা",
+  "category": "সর্বনাম",
+  "example": "‘ওনকো’ মানে তারা।",
+  "exampleStandard": "‘ওনকো’ শব্দের অর্থ তারা।",
+  "pronunciation": "onko"
+ },
+ {
+  "word": "মিৎ",
+  "roman": "mit",
+  "language": "সাঁওতালি",
+  "meaning": "এক",
+  "category": "সংখ্যা",
+  "example": "‘মিৎ’ মানে এক।",
+  "exampleStandard": "‘মিৎ’ শব্দের অর্থ এক।",
+  "pronunciation": "mit"
+ },
+ {
+  "word": "বার",
+  "roman": "bar",
+  "language": "সাঁওতালি",
+  "meaning": "দুই",
+  "category": "সংখ্যা",
+  "example": "‘বার’ মানে দুই।",
+  "exampleStandard": "‘বার’ শব্দের অর্থ দুই।",
+  "pronunciation": "bar"
+ },
+ {
+  "word": "পে",
+  "roman": "pe",
+  "language": "সাঁওতালি",
+  "meaning": "তিন",
+  "category": "সংখ্যা",
+  "example": "‘পে’ মানে তিন।",
+  "exampleStandard": "‘পে’ শব্দের অর্থ তিন।",
+  "pronunciation": "pe"
+ },
+ {
+  "word": "পন",
+  "roman": "pon",
+  "language": "সাঁওতালি",
+  "meaning": "চার",
+  "category": "সংখ্যা",
+  "example": "‘পন’ মানে চার।",
+  "exampleStandard": "‘পন’ শব্দের অর্থ চার।",
+  "pronunciation": "pon"
+ },
+ {
+  "word": "মড়ে",
+  "roman": "more",
+  "language": "সাঁওতালি",
+  "meaning": "পাঁচ",
+  "category": "সংখ্যা",
+  "example": "‘মড়ে’ মানে পাঁচ।",
+  "exampleStandard": "‘মড়ে’ শব্দের অর্থ পাঁচ।",
+  "pronunciation": "more"
+ },
+ {
+  "word": "তুরুই",
+  "roman": "turui",
+  "language": "সাঁওতালি",
+  "meaning": "ছয়",
+  "category": "সংখ্যা",
+  "example": "‘তুরুই’ মানে ছয়।",
+  "exampleStandard": "‘তুরুই’ শব্দের অর্থ ছয়।",
+  "pronunciation": "turui"
+ },
+ {
+  "word": "এয়ায়",
+  "roman": "eyay",
+  "language": "সাঁওতালি",
+  "meaning": "সাত",
+  "category": "সংখ্যা",
+  "example": "‘এয়ায়’ মানে সাত।",
+  "exampleStandard": "‘এয়ায়’ শব্দের অর্থ সাত।",
+  "pronunciation": "eyay"
+ },
+ {
+  "word": "ইরাল",
+  "roman": "iral",
+  "language": "সাঁওতালি",
+  "meaning": "আট",
+  "category": "সংখ্যা",
+  "example": "‘ইরাল’ মানে আট।",
+  "exampleStandard": "‘ইরাল’ শব্দের অর্থ আট।",
+  "pronunciation": "iral"
+ },
+ {
+  "word": "আরে",
+  "roman": "are",
+  "language": "সাঁওতালি",
+  "meaning": "নয়",
+  "category": "সংখ্যা",
+  "example": "‘আরে’ মানে নয়।",
+  "exampleStandard": "‘আরে’ শব্দের অর্থ নয়।",
+  "pronunciation": "are"
+ },
+ {
+  "word": "গেল",
+  "roman": "gel",
+  "language": "সাঁওতালি",
+  "meaning": "দশ",
+  "category": "সংখ্যা",
+  "example": "‘গেল’ মানে দশ।",
+  "exampleStandard": "‘গেল’ শব্দের অর্থ দশ।",
+  "pronunciation": "gel"
+ },
+ {
+  "word": "বাবা",
+  "roman": "baba",
+  "language": "সাঁওতালি",
+  "meaning": "বাবা",
+  "category": "পরিবার",
+  "example": "নোয়া বাবা কানা।",
+  "exampleStandard": "এটা বাবা।",
+  "pronunciation": "baba"
+ },
+ {
+  "word": "আয়ো",
+  "roman": "ayo",
+  "language": "সাঁওতালি",
+  "meaning": "মা",
+  "category": "পরিবার",
+  "example": "নোয়া আয়ো কানা।",
+  "exampleStandard": "এটা মা।",
+  "pronunciation": "ayo"
+ },
+ {
+  "word": "দাদা",
+  "roman": "dada",
+  "language": "সাঁওতালি",
+  "meaning": "বড় ভাই",
+  "category": "পরিবার",
+  "example": "নোয়া দাদা কানা।",
+  "exampleStandard": "এটা বড় ভাই।",
+  "pronunciation": "dada"
+ },
+ {
+  "word": "দাই",
+  "roman": "dai",
+  "language": "সাঁওতালি",
+  "meaning": "বড় বোন",
+  "category": "পরিবার",
+  "example": "নোয়া দাই কানা।",
+  "exampleStandard": "এটা বড় বোন।",
+  "pronunciation": "dai"
+ },
+ {
+  "word": "হপন",
+  "roman": "hopon",
+  "language": "সাঁওতালি",
+  "meaning": "ছেলে / সন্তান",
+  "category": "পরিবার",
+  "example": "নোয়া হপন কানা।",
+  "exampleStandard": "এটা ছেলে।",
+  "pronunciation": "hopon"
+ },
+ {
+  "word": "হপন এরা",
+  "roman": "hopon era",
+  "language": "সাঁওতালি",
+  "meaning": "মেয়ে",
+  "category": "পরিবার",
+  "example": "নোয়া হপন এরা কানা।",
+  "exampleStandard": "এটা মেয়ে।",
+  "pronunciation": "hopon era"
+ },
+ {
+  "word": "দাকা",
+  "roman": "daka",
+  "language": "সাঁওতালি",
+  "meaning": "ভাত",
+  "category": "খাবার",
+  "example": "নোয়া দাকা কানা।",
+  "exampleStandard": "এটা ভাত।",
+  "pronunciation": "daka"
+ },
+ {
+  "word": "দাঃ",
+  "roman": "dak",
+  "language": "সাঁওতালি",
+  "meaning": "পানি",
+  "category": "খাবার",
+  "example": "নোয়া দাঃ কানা।",
+  "exampleStandard": "এটা পানি।",
+  "pronunciation": "dak"
+ },
+ {
+  "word": "হাকো",
+  "roman": "hako",
+  "language": "সাঁওতালি",
+  "meaning": "মাছ",
+  "category": "খাবার",
+  "example": "নোয়া হাকো কানা।",
+  "exampleStandard": "এটা মাছ।",
+  "pronunciation": "hako"
+ },
+ {
+  "word": "জেল",
+  "roman": "jel",
+  "language": "সাঁওতালি",
+  "meaning": "মাংস",
+  "category": "খাবার",
+  "example": "নোয়া জেল কানা।",
+  "exampleStandard": "এটা মাংস।",
+  "pronunciation": "jel"
+ },
+ {
+  "word": "বেলে",
+  "roman": "bele",
+  "language": "সাঁওতালি",
+  "meaning": "ডিম",
+  "category": "খাবার",
+  "example": "নোয়া বেলে কানা।",
+  "exampleStandard": "এটা ডিম।",
+  "pronunciation": "bele"
+ },
+ {
+  "word": "বুলুং",
+  "roman": "bulun",
+  "language": "সাঁওতালি",
+  "meaning": "লবণ",
+  "category": "খাবার",
+  "example": "নোয়া বুলুং কানা।",
+  "exampleStandard": "এটা লবণ।",
+  "pronunciation": "bulun"
+ },
+ {
+  "word": "দারে",
+  "roman": "dare",
+  "language": "সাঁওতালি",
+  "meaning": "গাছ",
+  "category": "প্রকৃতি",
+  "example": "নোয়া দারে কানা।",
+  "exampleStandard": "এটা গাছ।",
+  "pronunciation": "dare"
+ },
+ {
+  "word": "বাহা",
+  "roman": "baha",
+  "language": "সাঁওতালি",
+  "meaning": "ফুল",
+  "category": "প্রকৃতি",
+  "example": "নোয়া বাহা কানা।",
+  "exampleStandard": "এটা ফুল।",
+  "pronunciation": "baha"
+ },
+ {
+  "word": "গাডা",
+  "roman": "gada",
+  "language": "সাঁওতালি",
+  "meaning": "নদী",
+  "category": "প্রকৃতি",
+  "example": "নোয়া গাডা কানা।",
+  "exampleStandard": "এটা নদী।",
+  "pronunciation": "gada"
+ },
+ {
+  "word": "বুরু",
+  "roman": "buru",
+  "language": "সাঁওতালি",
+  "meaning": "পাহাড়",
+  "category": "প্রকৃতি",
+  "example": "নোয়া বুরু কানা।",
+  "exampleStandard": "এটা পাহাড়।",
+  "pronunciation": "buru"
+ },
+ {
+  "word": "সিঞ",
+  "roman": "sing",
+  "language": "সাঁওতালি",
+  "meaning": "সূর্য / দিন",
+  "category": "প্রকৃতি",
+  "example": "নোয়া সিঞ কানা।",
+  "exampleStandard": "এটা সূর্য।",
+  "pronunciation": "sing"
+ },
+ {
+  "word": "ওড়াক",
+  "roman": "orak",
+  "language": "সাঁওতালি",
+  "meaning": "ঘর",
+  "category": "ঘরবাড়ি",
+  "example": "নোয়া ওড়াক কানা।",
+  "exampleStandard": "এটা ঘর।",
+  "pronunciation": "orak"
+ },
+ {
+  "word": "আতো",
+  "roman": "ato",
+  "language": "সাঁওতালি",
+  "meaning": "গ্রাম",
+  "category": "ঘরবাড়ি",
+  "example": "নোয়া আতো কানা।",
+  "exampleStandard": "এটা গ্রাম।",
+  "pronunciation": "ato"
+ },
+ {
+  "word": "বহক",
+  "roman": "bohok",
+  "language": "সাঁওতালি",
+  "meaning": "মাথা",
+  "category": "শরীর",
+  "example": "নোয়া বহক কানা।",
+  "exampleStandard": "এটা মাথা।",
+  "pronunciation": "bohok"
+ },
+ {
+  "word": "মেৎ",
+  "roman": "met",
+  "language": "সাঁওতালি",
+  "meaning": "চোখ",
+  "category": "শরীর",
+  "example": "নোয়া মেৎ কানা।",
+  "exampleStandard": "এটা চোখ।",
+  "pronunciation": "met"
+ },
+ {
+  "word": "তি",
+  "roman": "ti",
+  "language": "সাঁওতালি",
+  "meaning": "হাত",
+  "category": "শরীর",
+  "example": "নোয়া তি কানা।",
+  "exampleStandard": "এটা হাত।",
+  "pronunciation": "ti"
+ },
+ {
+  "word": "নামেঙ্গামা",
+  "roman": "namengama",
+  "language": "গারো (আ·চিক)",
+  "meaning": "কেমন আছো?",
+  "category": "অভিবাদন",
+  "example": "নামেঙ্গামা?",
+  "exampleStandard": "কেমন আছো?",
+  "pronunciation": "namengama"
+ },
+ {
+  "word": "নামেঙ্গা",
+  "roman": "namenga",
+  "language": "গারো (আ·চিক)",
+  "meaning": "ভালো আছি",
+  "category": "অভিবাদন",
+  "example": "নামেঙ্গা।",
+  "exampleStandard": "ভালো আছি।",
+  "pronunciation": "namenga"
+ },
+ {
+  "word": "মিতেলা",
+  "roman": "mitela",
+  "language": "গারো (আ·চিক)",
+  "meaning": "ধন্যবাদ",
+  "category": "অভিবাদন",
+  "example": "মিতেলা।",
+  "exampleStandard": "ধন্যবাদ।",
+  "pronunciation": "mitela"
+ },
+ {
+  "word": "আঙা",
+  "roman": "anga",
+  "language": "গারো (আ·চিক)",
+  "meaning": "আমি",
+  "category": "সর্বনাম",
+  "example": "আঙা নামেঙ্গা।",
+  "exampleStandard": "আমি ভালো আছি।",
+  "pronunciation": "anga"
+ },
+ {
+  "word": "না·আ",
+  "roman": "na'a",
+  "language": "গারো (আ·চিক)",
+  "meaning": "তুমি",
+  "category": "সর্বনাম",
+  "example": "না·আ নামেঙ্গামা?",
+  "exampleStandard": "তুমি কেমন আছো?",
+  "pronunciation": "na'a"
+ },
+ {
+  "word": "উআ",
+  "roman": "ua",
+  "language": "গারো (আ·চিক)",
+  "meaning": "সে",
+  "category": "সর্বনাম",
+  "example": "‘উআ’ মানে সে।",
+  "exampleStandard": "‘উআ’ শব্দের অর্থ সে।",
+  "pronunciation": "ua"
+ },
+ {
+  "word": "চিঙা",
+  "roman": "chinga",
+  "language": "গারো (আ·চিক)",
+  "meaning": "আমরা",
+  "category": "সর্বনাম",
+  "example": "‘চিঙা’ মানে আমরা।",
+  "exampleStandard": "‘চিঙা’ শব্দের অর্থ আমরা।",
+  "pronunciation": "chinga"
+ },
+ {
+  "word": "নাসোঙা",
+  "roman": "nasonga",
+  "language": "গারো (আ·চিক)",
+  "meaning": "তোমরা",
+  "category": "সর্বনাম",
+  "example": "‘নাসোঙা’ মানে তোমরা।",
+  "exampleStandard": "‘নাসোঙা’ শব্দের অর্থ তোমরা।",
+  "pronunciation": "nasonga"
+ },
+ {
+  "word": "উসোঙা",
+  "roman": "usonga",
+  "language": "গারো (আ·চিক)",
+  "meaning": "তারা",
+  "category": "সর্বনাম",
+  "example": "‘উসোঙা’ মানে তারা।",
+  "exampleStandard": "‘উসোঙা’ শব্দের অর্থ তারা।",
+  "pronunciation": "usonga"
+ },
+ {
+  "word": "সা",
+  "roman": "sa",
+  "language": "গারো (আ·চিক)",
+  "meaning": "এক",
+  "category": "সংখ্যা",
+  "example": "‘সা’ মানে এক।",
+  "exampleStandard": "‘সা’ শব্দের অর্থ এক।",
+  "pronunciation": "sa"
+ },
+ {
+  "word": "গ্নি",
+  "roman": "gni",
+  "language": "গারো (আ·চিক)",
+  "meaning": "দুই",
+  "category": "সংখ্যা",
+  "example": "‘গ্নি’ মানে দুই।",
+  "exampleStandard": "‘গ্নি’ শব্দের অর্থ দুই।",
+  "pronunciation": "gni"
+ },
+ {
+  "word": "গিতাম",
+  "roman": "gitam",
+  "language": "গারো (আ·চিক)",
+  "meaning": "তিন",
+  "category": "সংখ্যা",
+  "example": "‘গিতাম’ মানে তিন।",
+  "exampleStandard": "‘গিতাম’ শব্দের অর্থ তিন।",
+  "pronunciation": "gitam"
+ },
+ {
+  "word": "ব্রি",
+  "roman": "bri",
+  "language": "গারো (আ·চিক)",
+  "meaning": "চার",
+  "category": "সংখ্যা",
+  "example": "‘ব্রি’ মানে চার।",
+  "exampleStandard": "‘ব্রি’ শব্দের অর্থ চার।",
+  "pronunciation": "bri"
+ },
+ {
+  "word": "বঙা",
+  "roman": "bonga",
+  "language": "গারো (আ·চিক)",
+  "meaning": "পাঁচ",
+  "category": "সংখ্যা",
+  "example": "‘বঙা’ মানে পাঁচ।",
+  "exampleStandard": "‘বঙা’ শব্দের অর্থ পাঁচ।",
+  "pronunciation": "bonga"
+ },
+ {
+  "word": "দক",
+  "roman": "dok",
+  "language": "গারো (আ·চিক)",
+  "meaning": "ছয়",
+  "category": "সংখ্যা",
+  "example": "‘দক’ মানে ছয়।",
+  "exampleStandard": "‘দক’ শব্দের অর্থ ছয়।",
+  "pronunciation": "dok"
+ },
+ {
+  "word": "স্নি",
+  "roman": "sni",
+  "language": "গারো (আ·চিক)",
+  "meaning": "সাত",
+  "category": "সংখ্যা",
+  "example": "‘স্নি’ মানে সাত।",
+  "exampleStandard": "‘স্নি’ শব্দের অর্থ সাত।",
+  "pronunciation": "sni"
+ },
+ {
+  "word": "চেত",
+  "roman": "chet",
+  "language": "গারো (আ·চিক)",
+  "meaning": "আট",
+  "category": "সংখ্যা",
+  "example": "‘চেত’ মানে আট।",
+  "exampleStandard": "‘চেত’ শব্দের অর্থ আট।",
+  "pronunciation": "chet"
+ },
+ {
+  "word": "স্কু",
+  "roman": "sku",
+  "language": "গারো (আ·চিক)",
+  "meaning": "নয়",
+  "category": "সংখ্যা",
+  "example": "‘স্কু’ মানে নয়।",
+  "exampleStandard": "‘স্কু’ শব্দের অর্থ নয়।",
+  "pronunciation": "sku"
+ },
+ {
+  "word": "চিখুং",
+  "roman": "chikung",
+  "language": "গারো (আ·চিক)",
+  "meaning": "দশ",
+  "category": "সংখ্যা",
+  "example": "‘চিখুং’ মানে দশ।",
+  "exampleStandard": "‘চিখুং’ শব্দের অর্থ দশ।",
+  "pronunciation": "chikung"
+ },
+ {
+  "word": "আপা",
+  "roman": "apa",
+  "language": "গারো (আ·চিক)",
+  "meaning": "বাবা",
+  "category": "পরিবার",
+  "example": "ইয়া আপা ওঙা।",
+  "exampleStandard": "এটা বাবা।",
+  "pronunciation": "apa"
+ },
+ {
+  "word": "আমা",
+  "roman": "ama",
+  "language": "গারো (আ·চিক)",
+  "meaning": "মা",
+  "category": "পরিবার",
+  "example": "ইয়া আমা ওঙা।",
+  "exampleStandard": "এটা মা।",
+  "pronunciation": "ama"
+ },
+ {
+  "word": "আদা",
+  "roman": "ada",
+  "language": "গারো (আ·চিক)",
+  "meaning": "বড় ভাই",
+  "category": "পরিবার",
+  "example": "ইয়া আদা ওঙা।",
+  "exampleStandard": "এটা বড় ভাই।",
+  "pronunciation": "ada"
+ },
+ {
+  "word": "আবি",
+  "roman": "abi",
+  "language": "গারো (আ·চিক)",
+  "meaning": "বড় বোন",
+  "category": "পরিবার",
+  "example": "ইয়া আবি ওঙা।",
+  "exampleStandard": "এটা বড় বোন।",
+  "pronunciation": "abi"
+ },
+ {
+  "word": "দেপান্তে",
+  "roman": "depante",
+  "language": "গারো (আ·চিক)",
+  "meaning": "ছেলে",
+  "category": "পরিবার",
+  "example": "ইয়া দেপান্তে ওঙা।",
+  "exampleStandard": "এটা ছেলে।",
+  "pronunciation": "depante"
+ },
+ {
+  "word": "দেমেচিক",
+  "roman": "demechik",
+  "language": "গারো (আ·চিক)",
+  "meaning": "মেয়ে",
+  "category": "পরিবার",
+  "example": "ইয়া দেমেচিক ওঙা।",
+  "exampleStandard": "এটা মেয়ে।",
+  "pronunciation": "demechik"
+ },
+ {
+  "word": "মি",
+  "roman": "mi",
+  "language": "গারো (আ·চিক)",
+  "meaning": "ভাত",
+  "category": "খাবার",
+  "example": "ইয়া মি ওঙা।",
+  "exampleStandard": "এটা ভাত।",
+  "pronunciation": "mi"
+ },
+ {
+  "word": "চি",
+  "roman": "chi",
+  "language": "গারো (আ·চিক)",
+  "meaning": "পানি",
+  "category": "খাবার",
+  "example": "ইয়া চি ওঙা।",
+  "exampleStandard": "এটা পানি।",
+  "pronunciation": "chi"
+ },
+ {
+  "word": "না·তোক",
+  "roman": "na'tok",
+  "language": "গারো (আ·চিক)",
+  "meaning": "মাছ",
+  "category": "খাবার",
+  "example": "ইয়া না·তোক ওঙা।",
+  "exampleStandard": "এটা মাছ।",
+  "pronunciation": "na'tok"
+ },
+ {
+  "word": "বিয়েন",
+  "roman": "bien",
+  "language": "গারো (আ·চিক)",
+  "meaning": "মাংস",
+  "category": "খাবার",
+  "example": "ইয়া বিয়েন ওঙা।",
+  "exampleStandard": "এটা মাংস।",
+  "pronunciation": "bien"
+ },
+ {
+  "word": "দো·চি",
+  "roman": "do'chi",
+  "language": "গারো (আ·চিক)",
+  "meaning": "ডিম",
+  "category": "খাবার",
+  "example": "ইয়া দো·চি ওঙা।",
+  "exampleStandard": "এটা ডিম।",
+  "pronunciation": "do'chi"
+ },
+ {
+  "word": "সাম",
+  "roman": "sam",
+  "language": "গারো (আ·চিক)",
+  "meaning": "লবণ",
+  "category": "খাবার",
+  "example": "ইয়া সাম ওঙা।",
+  "exampleStandard": "এটা লবণ।",
+  "pronunciation": "sam"
+ },
+ {
+  "word": "বোল",
+  "roman": "bol",
+  "language": "গারো (আ·চিক)",
+  "meaning": "গাছ",
+  "category": "প্রকৃতি",
+  "example": "ইয়া বোল ওঙা।",
+  "exampleStandard": "এটা গাছ।",
+  "pronunciation": "bol"
+ },
+ {
+  "word": "বিবাল",
+  "roman": "bibal",
+  "language": "গারো (আ·চিক)",
+  "meaning": "ফুল",
+  "category": "প্রকৃতি",
+  "example": "ইয়া বিবাল ওঙা।",
+  "exampleStandard": "এটা ফুল।",
+  "pronunciation": "bibal"
+ },
+ {
+  "word": "চিবিমা",
+  "roman": "chibima",
+  "language": "গারো (আ·চিক)",
+  "meaning": "নদী",
+  "category": "প্রকৃতি",
+  "example": "ইয়া চিবিমা ওঙা।",
+  "exampleStandard": "এটা নদী।",
+  "pronunciation": "chibima"
+ },
+ {
+  "word": "আ·ব্রি",
+  "roman": "a'bri",
+  "language": "গারো (আ·চিক)",
+  "meaning": "পাহাড়",
+  "category": "প্রকৃতি",
+  "example": "ইয়া আ·ব্রি ওঙা।",
+  "exampleStandard": "এটা পাহাড়।",
+  "pronunciation": "a'bri"
+ },
+ {
+  "word": "সাল",
+  "roman": "sal",
+  "language": "গারো (আ·চিক)",
+  "meaning": "সূর্য / দিন",
+  "category": "প্রকৃতি",
+  "example": "ইয়া সাল ওঙা।",
+  "exampleStandard": "এটা সূর্য।",
+  "pronunciation": "sal"
+ },
+ {
+  "word": "নক",
+  "roman": "nok",
+  "language": "গারো (আ·চিক)",
+  "meaning": "ঘর",
+  "category": "ঘরবাড়ি",
+  "example": "ইয়া নক ওঙা।",
+  "exampleStandard": "এটা ঘর।",
+  "pronunciation": "nok"
+ },
+ {
+  "word": "সং",
+  "roman": "song",
+  "language": "গারো (আ·চিক)",
+  "meaning": "গ্রাম",
+  "category": "ঘরবাড়ি",
+  "example": "ইয়া সং ওঙা।",
+  "exampleStandard": "এটা গ্রাম।",
+  "pronunciation": "song"
+ },
+ {
+  "word": "স্কো",
+  "roman": "sko",
+  "language": "গারো (আ·চিক)",
+  "meaning": "মাথা",
+  "category": "শরীর",
+  "example": "ইয়া স্কো ওঙা।",
+  "exampleStandard": "এটা মাথা।",
+  "pronunciation": "sko"
+ },
+ {
+  "word": "মিকরোন",
+  "roman": "mikron",
+  "language": "গারো (আ·চিক)",
+  "meaning": "চোখ",
+  "category": "শরীর",
+  "example": "ইয়া মিকরোন ওঙা।",
+  "exampleStandard": "এটা চোখ।",
+  "pronunciation": "mikron"
+ },
+ {
+  "word": "জাক",
+  "roman": "jak",
+  "language": "গারো (আ·চিক)",
+  "meaning": "হাত",
+  "category": "শরীর",
+  "example": "ইয়া জাক ওঙা।",
+  "exampleStandard": "এটা হাত।",
+  "pronunciation": "jak"
+ },
+ {
+  "word": "নমস্কার",
+  "roman": "nomoskar",
+  "language": "হাজং",
+  "meaning": "নমস্কার",
+  "category": "অভিবাদন",
+  "example": "নমস্কার।",
+  "exampleStandard": "নমস্কার।",
+  "pronunciation": "nomoskar"
+ },
+ {
+  "word": "কেঙ্কা আছিস",
+  "roman": "kenka achis",
+  "language": "হাজং",
+  "meaning": "কেমন আছো?",
+  "category": "অভিবাদন",
+  "example": "কেঙ্কা আছিস?",
+  "exampleStandard": "কেমন আছো?",
+  "pronunciation": "kenka achis"
+ },
+ {
+  "word": "ভালা আছং",
+  "roman": "bhala achong",
+  "language": "হাজং",
+  "meaning": "ভালো আছি",
+  "category": "অভিবাদন",
+  "example": "ভালা আছং।",
+  "exampleStandard": "ভালো আছি।",
+  "pronunciation": "bhala achong"
+ },
+ {
+  "word": "ধন্যবাদ",
+  "roman": "dhonnobad",
+  "language": "হাজং",
+  "meaning": "ধন্যবাদ",
+  "category": "অভিবাদন",
+  "example": "ধন্যবাদ।",
+  "exampleStandard": "ধন্যবাদ।",
+  "pronunciation": "dhonnobad"
+ },
+ {
+  "word": "মুই",
+  "roman": "mui",
+  "language": "হাজং",
+  "meaning": "আমি",
+  "category": "সর্বনাম",
+  "example": "মুই ভালা আছং।",
+  "exampleStandard": "আমি ভালো আছি।",
+  "pronunciation": "mui"
+ },
+ {
+  "word": "তুই",
+  "roman": "tui",
+  "language": "হাজং",
+  "meaning": "তুমি",
+  "category": "সর্বনাম",
+  "example": "তুই কেঙ্কা আছিস?",
+  "exampleStandard": "তুমি কেমন আছো?",
+  "pronunciation": "tui"
+ },
+ {
+  "word": "উই",
+  "roman": "ui",
+  "language": "হাজং",
+  "meaning": "সে",
+  "category": "সর্বনাম",
+  "example": "‘উই’ মানে সে।",
+  "exampleStandard": "‘উই’ শব্দের অর্থ সে।",
+  "pronunciation": "ui"
+ },
+ {
+  "word": "মুইলা",
+  "roman": "muila",
+  "language": "হাজং",
+  "meaning": "আমরা",
+  "category": "সর্বনাম",
+  "example": "‘মুইলা’ মানে আমরা।",
+  "exampleStandard": "‘মুইলা’ শব্দের অর্থ আমরা।",
+  "pronunciation": "muila"
+ },
+ {
+  "word": "তুইলা",
+  "roman": "tuila",
+  "language": "হাজং",
+  "meaning": "তোমরা",
+  "category": "সর্বনাম",
+  "example": "‘তুইলা’ মানে তোমরা।",
+  "exampleStandard": "‘তুইলা’ শব্দের অর্থ তোমরা।",
+  "pronunciation": "tuila"
+ },
+ {
+  "word": "উইলা",
+  "roman": "uila",
+  "language": "হাজং",
+  "meaning": "তারা",
+  "category": "সর্বনাম",
+  "example": "‘উইলা’ মানে তারা।",
+  "exampleStandard": "‘উইলা’ শব্দের অর্থ তারা।",
+  "pronunciation": "uila"
+ },
+ {
+  "word": "এক",
+  "roman": "ek",
+  "language": "হাজং",
+  "meaning": "এক",
+  "category": "সংখ্যা",
+  "example": "‘এক’ মানে এক।",
+  "exampleStandard": "‘এক’ শব্দের অর্থ এক।",
+  "pronunciation": "ek"
+ },
+ {
+  "word": "দুই",
+  "roman": "dui",
+  "language": "হাজং",
+  "meaning": "দুই",
+  "category": "সংখ্যা",
+  "example": "‘দুই’ মানে দুই।",
+  "exampleStandard": "‘দুই’ শব্দের অর্থ দুই।",
+  "pronunciation": "dui"
+ },
+ {
+  "word": "তিন",
+  "roman": "tin",
+  "language": "হাজং",
+  "meaning": "তিন",
+  "category": "সংখ্যা",
+  "example": "‘তিন’ মানে তিন।",
+  "exampleStandard": "‘তিন’ শব্দের অর্থ তিন।",
+  "pronunciation": "tin"
+ },
+ {
+  "word": "চাইর",
+  "roman": "chair",
+  "language": "হাজং",
+  "meaning": "চার",
+  "category": "সংখ্যা",
+  "example": "‘চাইর’ মানে চার।",
+  "exampleStandard": "‘চাইর’ শব্দের অর্থ চার।",
+  "pronunciation": "chair"
+ },
+ {
+  "word": "পাঁচ",
+  "roman": "panch",
+  "language": "হাজং",
+  "meaning": "পাঁচ",
+  "category": "সংখ্যা",
+  "example": "‘পাঁচ’ মানে পাঁচ।",
+  "exampleStandard": "‘পাঁচ’ শব্দের অর্থ পাঁচ।",
+  "pronunciation": "panch"
+ },
+ {
+  "word": "ছয়",
+  "roman": "chhoy",
+  "language": "হাজং",
+  "meaning": "ছয়",
+  "category": "সংখ্যা",
+  "example": "‘ছয়’ মানে ছয়।",
+  "exampleStandard": "‘ছয়’ শব্দের অর্থ ছয়।",
+  "pronunciation": "chhoy"
+ },
+ {
+  "word": "সাত",
+  "roman": "sat",
+  "language": "হাজং",
+  "meaning": "সাত",
+  "category": "সংখ্যা",
+  "example": "‘সাত’ মানে সাত।",
+  "exampleStandard": "‘সাত’ শব্দের অর্থ সাত।",
+  "pronunciation": "sat"
+ },
+ {
+  "word": "আট",
+  "roman": "at",
+  "language": "হাজং",
+  "meaning": "আট",
+  "category": "সংখ্যা",
+  "example": "‘আট’ মানে আট।",
+  "exampleStandard": "‘আট’ শব্দের অর্থ আট।",
+  "pronunciation": "at"
+ },
+ {
+  "word": "নয়",
+  "roman": "noy",
+  "language": "হাজং",
+  "meaning": "নয়",
+  "category": "সংখ্যা",
+  "example": "‘নয়’ মানে নয়।",
+  "exampleStandard": "‘নয়’ শব্দের অর্থ নয়।",
+  "pronunciation": "noy"
+ },
+ {
+  "word": "দশ",
+  "roman": "dosh",
+  "language": "হাজং",
+  "meaning": "দশ",
+  "category": "সংখ্যা",
+  "example": "‘দশ’ মানে দশ।",
+  "exampleStandard": "‘দশ’ শব্দের অর্থ দশ।",
+  "pronunciation": "dosh"
+ },
+ {
+  "word": "বাবা",
+  "roman": "baba",
+  "language": "হাজং",
+  "meaning": "বাবা",
+  "category": "পরিবার",
+  "example": "ইডা বাবা।",
+  "exampleStandard": "এটা বাবা।",
+  "pronunciation": "baba"
+ },
+ {
+  "word": "মাও",
+  "roman": "mao",
+  "language": "হাজং",
+  "meaning": "মা",
+  "category": "পরিবার",
+  "example": "ইডা মাও।",
+  "exampleStandard": "এটা মা।",
+  "pronunciation": "mao"
+ },
+ {
+  "word": "দাদা",
+  "roman": "dada",
+  "language": "হাজং",
+  "meaning": "বড় ভাই",
+  "category": "পরিবার",
+  "example": "ইডা দাদা।",
+  "exampleStandard": "এটা বড় ভাই।",
+  "pronunciation": "dada"
+ },
+ {
+  "word": "বাই",
+  "roman": "bai",
+  "language": "হাজং",
+  "meaning": "বড় বোন",
+  "category": "পরিবার",
+  "example": "ইডা বাই।",
+  "exampleStandard": "এটা বড় বোন।",
+  "pronunciation": "bai"
+ },
+ {
+  "word": "পোলা",
+  "roman": "pola",
+  "language": "হাজং",
+  "meaning": "ছেলে",
+  "category": "পরিবার",
+  "example": "ইডা পোলা।",
+  "exampleStandard": "এটা ছেলে।",
+  "pronunciation": "pola"
+ },
+ {
+  "word": "মাইয়া",
+  "roman": "maiya",
+  "language": "হাজং",
+  "meaning": "মেয়ে",
+  "category": "পরিবার",
+  "example": "ইডা মাইয়া।",
+  "exampleStandard": "এটা মেয়ে।",
+  "pronunciation": "maiya"
+ },
+ {
+  "word": "ভাত",
+  "roman": "bhat",
+  "language": "হাজং",
+  "meaning": "ভাত",
+  "category": "খাবার",
+  "example": "ইডা ভাত।",
+  "exampleStandard": "এটা ভাত।",
+  "pronunciation": "bhat"
+ },
+ {
+  "word": "পানি",
+  "roman": "pani",
+  "language": "হাজং",
+  "meaning": "পানি",
+  "category": "খাবার",
+  "example": "ইডা পানি।",
+  "exampleStandard": "এটা পানি।",
+  "pronunciation": "pani"
+ },
+ {
+  "word": "মাছ",
+  "roman": "mach",
+  "language": "হাজং",
+  "meaning": "মাছ",
+  "category": "খাবার",
+  "example": "ইডা মাছ।",
+  "exampleStandard": "এটা মাছ।",
+  "pronunciation": "mach"
+ },
+ {
+  "word": "মাংস",
+  "roman": "mangso",
+  "language": "হাজং",
+  "meaning": "মাংস",
+  "category": "খাবার",
+  "example": "ইডা মাংস।",
+  "exampleStandard": "এটা মাংস।",
+  "pronunciation": "mangso"
+ },
+ {
+  "word": "ডিম",
+  "roman": "dim",
+  "language": "হাজং",
+  "meaning": "ডিম",
+  "category": "খাবার",
+  "example": "ইডা ডিম।",
+  "exampleStandard": "এটা ডিম।",
+  "pronunciation": "dim"
+ },
+ {
+  "word": "নুন",
+  "roman": "nun",
+  "language": "হাজং",
+  "meaning": "লবণ",
+  "category": "খাবার",
+  "example": "ইডা নুন।",
+  "exampleStandard": "এটা লবণ।",
+  "pronunciation": "nun"
+ },
+ {
+  "word": "গাছ",
+  "roman": "gach",
+  "language": "হাজং",
+  "meaning": "গাছ",
+  "category": "প্রকৃতি",
+  "example": "ইডা গাছ।",
+  "exampleStandard": "এটা গাছ।",
+  "pronunciation": "gach"
+ },
+ {
+  "word": "ফুল",
+  "roman": "phul",
+  "language": "হাজং",
+  "meaning": "ফুল",
+  "category": "প্রকৃতি",
+  "example": "ইডা ফুল।",
+  "exampleStandard": "এটা ফুল।",
+  "pronunciation": "phul"
+ },
+ {
+  "word": "গাঙ",
+  "roman": "gang",
+  "language": "হাজং",
+  "meaning": "নদী",
+  "category": "প্রকৃতি",
+  "example": "ইডা গাঙ।",
+  "exampleStandard": "এটা নদী।",
+  "pronunciation": "gang"
+ },
+ {
+  "word": "পাহাড়",
+  "roman": "pahar",
+  "language": "হাজং",
+  "meaning": "পাহাড়",
+  "category": "প্রকৃতি",
+  "example": "ইডা পাহাড়।",
+  "exampleStandard": "এটা পাহাড়।",
+  "pronunciation": "pahar"
+ },
+ {
+  "word": "বেল",
+  "roman": "bel",
+  "language": "হাজং",
+  "meaning": "সূর্য",
+  "category": "প্রকৃতি",
+  "example": "ইডা বেল।",
+  "exampleStandard": "এটা সূর্য।",
+  "pronunciation": "bel"
+ },
+ {
+  "word": "ঘর",
+  "roman": "ghar",
+  "language": "হাজং",
+  "meaning": "ঘর",
+  "category": "ঘরবাড়ি",
+  "example": "ইডা ঘর।",
+  "exampleStandard": "এটা ঘর।",
+  "pronunciation": "ghar"
+ },
+ {
+  "word": "গাঁও",
+  "roman": "gao",
+  "language": "হাজং",
+  "meaning": "গ্রাম",
+  "category": "ঘরবাড়ি",
+  "example": "ইডা গাঁও।",
+  "exampleStandard": "এটা গ্রাম।",
+  "pronunciation": "gao"
+ },
+ {
+  "word": "মাথা",
+  "roman": "matha",
+  "language": "হাজং",
+  "meaning": "মাথা",
+  "category": "শরীর",
+  "example": "ইডা মাথা।",
+  "exampleStandard": "এটা মাথা।",
+  "pronunciation": "matha"
+ },
+ {
+  "word": "চোক",
+  "roman": "chok",
+  "language": "হাজং",
+  "meaning": "চোখ",
+  "category": "শরীর",
+  "example": "ইডা চোক।",
+  "exampleStandard": "এটা চোখ।",
+  "pronunciation": "chok"
+ },
+ {
+  "word": "ঠেং",
+  "roman": "theng",
+  "language": "হাজং",
+  "meaning": "পা",
+  "category": "শরীর",
+  "example": "ইডা ঠেং।",
+  "exampleStandard": "এটা পা।",
+  "pronunciation": "theng"
+ }
+]

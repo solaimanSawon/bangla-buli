@@ -4,7 +4,7 @@
 Bangladesh regional dialect (ancholik vasha) dictionary: a visitor hears a regional word and learns its standard/book Bangla meaning, with region, category, example sentence and standard translation.
 
 ## Plan
-1. Curated original dataset (808 entries, 11 regions) in `data/words.json` — compiled from common regional usage; references and regional-variation note on site.
+1. Curated original dataset (1,474 entries, 11 regions) in `data/words.json` — compiled from common regional usage; references and regional-variation note on site.
 2. Node + Express API (`server.js`), vanilla JS SPA (`public/`), Vercel-ready (`api/index.js`, `vercel.json`).
 3. Features: hero search (Bangla + Banglish + meaning), region/category chips with counts, word cards, detail modal with same-meaning across regions, compare view grouped by standard meaning, Word of the Day, quiz with score, favorites (localStorage), copy/share, add-your-word form (localStorage + JSON export), stats.
 4. Design: deep slate-indigo base, muted violet-slate accent (distinct from other sites), Hind Siliguri, responsive, calm motion.
