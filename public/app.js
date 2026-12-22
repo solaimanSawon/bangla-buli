@@ -1,3 +1,5 @@
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+window.addEventListener('load',()=>{if(!location.hash)window.scrollTo(0,0);});
 const $=s=>document.querySelector(s);let region='',category='',favOnly=false,allWords=[],mode='forward';
 const favs=new Set(JSON.parse(localStorage.getItem('bangla-buli-favs')||'[]'));
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
