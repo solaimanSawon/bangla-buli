@@ -1,4 +1,4 @@
-const assert=require('assert');const {search,words}=require('../server');
+const assert=require('assert');const {search,reverse,words}=require('../server');
 let n=0;const t=(name,fn)=>{fn();n++;console.log('ok',name);};
 t('dataset size',()=>assert(words.length>=250));
 t('regions 11',()=>assert.strictEqual(new Set(words.map(w=>w.region)).size,11));
@@ -8,4 +8,6 @@ t('search banglish',()=>assert(search('kita').length>=2));
 t('search region',()=>assert(search('সিলেট').every(w=>w.region==='সিলেট')));
 t('all entries complete',()=>words.forEach(w=>{assert(w.word&&w.meaning&&w.example&&w.exampleStandard&&w.roman)}));
 t('compare groups',()=>{const g=words.filter(w=>w.meaning==='আমি');assert(g.length>=9);});
+t('reverse ami tangail mui',()=>{const r=reverse('আমি','টাঙ্গাইল');assert.strictEqual(r.groups[0].meaning,'আমি');assert(r.groups[0].selected.some(w=>w.word==='মুই'));assert(r.groups[0].regions.length>=9);});
+t('reverse pani grouped',()=>{const r=reverse('পানি');assert(r.groups[0].regions.length>=5);});
 console.log(n+' tests passed');

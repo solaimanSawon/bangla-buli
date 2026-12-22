@@ -3,7 +3,11 @@ header{position:sticky;top:0;display:flex;justify-content:space-between;align-it
 .logo{font-size:24px;font-weight:700;color:#fff;text-decoration:none}.logo span{color:#a5a0d8}nav a{color:#c9c6dc;text-decoration:none;margin-left:18px}
 main{max-width:1100px;margin:auto;padding:0 20px 60px}.hero{text-align:center;padding:64px 0 30px}.tag{color:#a5a0d8;letter-spacing:2px}
 h1{font-size:clamp(32px,6vw,54px);line-height:1.25;margin:10px 0}.sub{color:#b9b6cc;max-width:640px;margin:auto}
-.searchwrap{position:relative;max-width:640px;margin:28px auto 6px;text-align:left}.searchbox{display:flex;gap:8px}.search-count{min-height:28px;margin:0 auto 14px;color:#c7c3ec;font-weight:600}#words{scroll-margin-top:76px}
+.mode-toggle{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:28px auto 0}.mode-btn{border-radius:999px;padding:10px 18px}.mode-btn.active{background:#5b57a8;border-color:#5b57a8;color:#fff;font-weight:700}
+.reverse-region{max-width:640px;margin:14px auto 0;display:flex;gap:10px;align-items:center;justify-content:center;color:#b9b6cc}.reverse-region[hidden]{display:none}.reverse-region select{flex:0 1 260px;padding:10px 14px}
+.reverse-group{grid-column:1/-1}.reverse-group h3{font-size:24px;margin:18px 0 4px}.reverse-region-name{color:#a5a0d8;font-weight:700;margin:16px 0 8px}
+.card.selected-region{border-color:#a5a0d8;background:linear-gradient(135deg,#2c2f4d,#202233);box-shadow:0 10px 30px rgba(0,0,0,.3)}.selected-label{color:#c7c3ec;font-weight:700;margin-bottom:8px}
+.searchwrap{position:relative;max-width:640px;margin:18px auto 6px;text-align:left}.searchbox{display:flex;gap:8px}.search-count{min-height:28px;margin:0 auto 14px;color:#c7c3ec;font-weight:600}#words{scroll-margin-top:76px}
 .suggestions{position:absolute;top:calc(100% + 6px);left:0;right:0;z-index:20;background:#202233;border:1px solid #3a3e57;border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.45);overflow:hidden;max-height:60vh;overflow-y:auto}
 .suggestions[hidden]{display:none}.suggestion{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:0;border-bottom:1px solid #2b2e40;border-radius:0;background:transparent;padding:12px 16px}
 .suggestion:last-child{border-bottom:0}.suggestion:hover,.suggestion.active{background:#2c2f4d;transform:none}

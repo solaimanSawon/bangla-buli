@@ -1,4 +1,4 @@
-const $=s=>document.querySelector(s);let region='',category='',favOnly=false,allWords=[];
+const $=s=>document.querySelector(s);let region='',category='',favOnly=false,allWords=[],mode='forward';
 const favs=new Set(JSON.parse(localStorage.getItem('bangla-buli-favs')||'[]'));
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 async function api(p){const r=await fetch(p);return r.json();}
@@ -13,18 +13,37 @@ function scrollToResults(){$('#words').scrollIntoView({behavior:'smooth',block:'
 function hideSuggestions(){$('#suggestions').hidden=true;$('#search').setAttribute('aria-expanded','false');activeSuggestion=-1;}
 function renderSuggestions(list,raw){const box=$('#suggestions');suggestions=list.slice(0,8);activeSuggestion=-1;
  if(!raw){hideSuggestions();return;}
- box.innerHTML=suggestions.length?suggestions.map((w,i)=>`<button type="button" role="option" class="suggestion" data-i="${i}"><span class="s-word">${esc(w.word)}</span><span class="s-meaning">বইয়ের অর্থ: ${esc(w.meaning)}</span><span class="s-region">${esc(w.region)}</span></button>`).join('')
+ box.innerHTML=suggestions.length?suggestions.map((w,i)=>mode==='reverse'
+ ?`<button type="button" role="option" class="suggestion" data-i="${i}"><span class="s-word">${esc(w.meaning)}</span><span class="s-meaning">${esc(w.items.slice(0,4).map(x=>x.word).join(', '))}</span><span class="s-region">${w.regions.length} অঞ্চল</span></button>`
+ :`<button type="button" role="option" class="suggestion" data-i="${i}"><span class="s-word">${esc(w.word)}</span><span class="s-meaning">বইয়ের অর্থ: ${esc(w.meaning)}</span><span class="s-region">${esc(w.region)}</span></button>`).join('')
  +(list.length>suggestions.length?`<button type="button" class="suggestion-more">আরও ${list.length-suggestions.length}টি ফলাফল — সব দেখুন</button>`:'')
  :`<div class="suggestion-empty">“${esc(raw)}” — কোনো শব্দ পাওয়া যায়নি</div>`;
  box.hidden=false;$('#search').setAttribute('aria-expanded','true');
  box.querySelectorAll('.suggestion').forEach(b=>b.onclick=()=>selectSuggestion(suggestions[+b.dataset.i]));
  const more=box.querySelector('.suggestion-more');if(more)more.onclick=()=>submitSearch();}
-async function selectSuggestion(w){if(!w)return;hideSuggestions();$('#search').value=w.word;await load();hideSuggestions();openWord(w.id);}
+async function selectSuggestion(w){if(!w)return;hideSuggestions();
+ if(mode==='reverse'){$('#search').value=w.meaning;await load();hideSuggestions();scrollToResults();return;}
+ $('#search').value=w.word;await load();hideSuggestions();openWord(w.id);}
 function setActiveSuggestion(i){const items=[...document.querySelectorAll('.suggestion')];if(!items.length)return;
  activeSuggestion=(i+items.length)%items.length;
  items.forEach((b,j)=>b.classList.toggle('active',j===activeSuggestion));
  items[activeSuggestion].scrollIntoView({block:'nearest'});}
 async function load(){const raw=$('#search').value.trim(),q=encodeURIComponent(raw),seq=++loadSeq;
+ if(mode==='reverse'){const sel=$('#reverseRegion').value;
+  if(!raw){$('#count').textContent='';$('#searchCount').textContent='বইয়ের শব্দ লিখুন — যেমন আমি, পানি, কী';
+   $('#grid').innerHTML='';$('#empty').textContent='বইয়ের শব্দ লিখলে অঞ্চল ধরে আঞ্চলিক শব্দ দেখাবে।';$('#empty').hidden=false;hideSuggestions();return;}
+  const d=await api(`/api/reverse?q=${q}&region=${encodeURIComponent(sel)}`);
+  if(seq!==loadSeq)return;
+  allWords=d.groups.flatMap(g=>g.items);
+  $('#count').textContent=d.total+'টি ফলাফল';
+  $('#searchCount').textContent=raw?`“${raw}” — ${d.total}টি আঞ্চলিক শব্দ, ${d.groups.length}টি বইয়ের অর্থ`:'বইয়ের শব্দ লিখুন, অঞ্চলভেদে কী বলে দেখুন';
+  $('#grid').innerHTML=d.groups.map(g=>`<div class="reverse-group"><h3>বইয়ের অর্থ: ${esc(g.meaning)}</h3>
+   ${sel?(g.selected.length?g.selected.map(w=>`<article class="card selected-region"><div class="selected-label">আপনার বাছাই করা অঞ্চল: ${esc(sel)}</div><div class="word">${esc(w.word)}</div><div class="roman">${esc(w.roman)}</div><p class="meta">${esc(w.example)}<br>${esc(w.exampleStandard)}</p><div class="actions"><button onclick="openWord(${w.id})">বিস্তারিত</button></div></article>`).join(''):`<p class="muted">${esc(sel)} অঞ্চলে এই অর্থের শব্দ তালিকায় নেই।</p>`):''}
+   ${g.regions.map(r=>`<div class="reverse-region-name">${esc(r.region)}</div><div class="grid">${r.words.map(card).join('')}</div>`).join('')}</div>`).join('');
+  $('#empty').textContent=raw?`“${raw}” — এই বইয়ের অর্থের কোনো আঞ্চলিক শব্দ পাওয়া যায়নি।`:'কোনো শব্দ পাওয়া যায়নি।';
+  $('#empty').hidden=d.total>0;
+  if(document.activeElement===$('#search'))renderSuggestions(d.groups,raw);
+  return;}
  const d=await api(`/api/words?q=${q}&region=${encodeURIComponent(region)}&category=${encodeURIComponent(category)}`);
  if(seq!==loadSeq)return;
  allWords=d.words;let list=favOnly?allWords.filter(w=>favs.has(w.id)):allWords;
@@ -56,12 +75,21 @@ $('#search').onkeydown=e=>{
   else submitSearch();}};
 $('#search').onfocus=()=>{if($('#search').value.trim())load();};
 document.addEventListener('click',e=>{if(!e.target.closest('.searchwrap'))hideSuggestions();});
+function setMode(m){mode=m;$('#modeForward').classList.toggle('active',m==='forward');
+ $('#modeReverse').classList.toggle('active',m==='reverse');
+ $('#reverseRegionWrap').hidden=m!=='reverse';
+ $('#search').placeholder=m==='reverse'?'বইয়ের শব্দ লিখুন — যেমন আমি, পানি, কী, ভালো…':'শব্দ বা অর্থ খুঁজুন — যেমন কিতা, kita, পানি, ভালো…';
+ hideSuggestions();load();$('#search').focus();}
+$('#modeForward').onclick=()=>setMode('forward');
+$('#modeReverse').onclick=()=>setMode('reverse');
+$('#reverseRegion').onchange=()=>load();
 $('#favOnly').onclick=()=>{favOnly=!favOnly;$('#favOnly').classList.toggle('fav',favOnly);load();};
 function chips(el,items,cb){el.innerHTML='<button class="chip active">সব</button>'+items.map(([k,v])=>`<button class="chip" data-v="${esc(k)}">${esc(k)} (${v})</button>`).join('');
  el.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{el.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');cb(b.dataset.v||'');load();});}
 async function init(){const s=await api('/api/stats');
  $('#stats').innerHTML=`<div class="stat"><b>${s.total}</b>শব্দ</div><div class="stat"><b>${Object.keys(s.regions).length}</b>অঞ্চল</div><div class="stat"><b>${s.meanings}</b>বইয়ের অর্থ</div>`;
  chips($('#regions'),Object.entries(s.regions),v=>region=v);chips($('#categories'),Object.entries(s.categories),v=>category=v);
+ $('#reverseRegion').innerHTML='<option value="">সব অঞ্চল</option>'+Object.keys(s.regions).map(r=>`<option>${esc(r)}</option>`).join('');
  const wod=await api('/api/word-of-day');$('#wod').innerHTML=`<div class="tag">আজকের শব্দ</div><div class="word">${esc(wod.word)}</div><div>${esc(wod.region)} — বইয়ের অর্থ: <b>${esc(wod.meaning)}</b></div>`;
  const cmp=await api('/api/compare');$('#meaningSelect').innerHTML=cmp.groups.map(g=>`<option>${esc(g.meaning)}</option>`).join('');
  const showCompare=async()=>{const d=await api('/api/compare?meaning='+encodeURIComponent($('#meaningSelect').value));
