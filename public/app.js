@@ -60,28 +60,36 @@ window.openWord=async id=>{const w=await api('/api/words/'+id);
  $('#modalBody').innerHTML=`<div class="word">${esc(w.word)}</div><div class="roman">${esc(w.roman)}</div>
  <div class="meaning">বইয়ের অর্থ: ${esc(w.meaning)}</div><p><span class="badge">${esc(w.region)}</span><span class="badge">${esc(w.category)}</span></p>
  <p>${esc(w.example)}<br><span class="muted">${esc(w.exampleStandard)}</span></p>
+ <div class="feedback"><h3>মন্তব্য</h3><div id="commentList"><p class="muted">লোড হচ্ছে…</p></div>
+ <form id="commentForm" class="mini-form">
+ <input name="name" maxlength="60" placeholder="আপনার নাম">
+ <textarea name="comment" maxlength="500" rows="2" required placeholder="এই শব্দ নিয়ে আপনার মন্তব্য"></textarea>
+ <button class="primary" type="submit">মন্তব্য করুন</button><p class="form-msg" id="commentMsg"></p></form>
+ <p class="muted">মন্তব্য পর্যালোচনার পর প্রকাশিত হয়।</p></div>
  <h3>অন্য অঞ্চলে একই অর্থ</h3>${w.sameMeaning.map(x=>`<p><b>${esc(x.word)}</b> — ${esc(x.region)}</p>`).join('')||'<p>নেই</p>'}
- <div class="feedback"><h3>সংশোধন জানান</h3>
+ <div class="feedback"><button class="primary" id="openCorr" type="button">সংশোধন জানান</button></div>`;
+ $('#modal').hidden=false;
+ const post=async(url,data,msgEl)=>{msgEl.textContent='পাঠানো হচ্ছে…';
+  try{const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+  const d=await r.json();msgEl.textContent=d.message||d.error||'হয়ে গেছে';return r.ok;}
+  catch(e){msgEl.textContent='পাঠানো যায়নি, আবার চেষ্টা করুন';return false;}};
+ $('#openCorr').onclick=()=>{let m=$('#corrModal');
+  if(!m){m=document.createElement('div');m.className='modal corr-modal';m.id='corrModal';
+   m.innerHTML='<div class="modalbox"><button class="close" id="closeCorr">✕</button><div id="corrBody"></div></div>';
+   document.body.appendChild(m);
+   m.onclick=e=>{if(e.target.id==='corrModal')m.hidden=true;};
+   m.querySelector('#closeCorr').onclick=()=>m.hidden=true;}
+  $('#corrBody').innerHTML=`<p class="muted">${esc(w.word)} (${esc(w.region)}) — বইয়ের অর্থ: ${esc(w.meaning)}</p><div class="feedback"><h3>সংশোধন জানান</h3>
  <p class="muted">অর্থ বা উদাহরণে ভিন্নতা থাকলে জানান। পর্যালোচনার পর সংগ্রহে যোগ হবে।</p>
  <form id="corrForm" class="mini-form">
  <input name="name" maxlength="60" placeholder="আপনার নাম (ঐচ্ছিক)">
  <input name="suggestedMeaning" maxlength="200" placeholder="সঠিক বইয়ের অর্থ">
  <input name="suggestedExample" maxlength="300" placeholder="উদাহরণ বাক্য">
  <textarea name="note" maxlength="500" rows="2" placeholder="আরও কিছু জানাতে চাইলে"></textarea>
- <button class="primary" type="submit">সংশোধন পাঠান</button><p class="form-msg" id="corrMsg"></p></form></div>
- <div class="feedback"><h3>মন্তব্য</h3><div id="commentList"><p class="muted">লোড হচ্ছে…</p></div>
- <form id="commentForm" class="mini-form">
- <input name="name" maxlength="60" placeholder="আপনার নাম">
- <textarea name="comment" maxlength="500" rows="2" required placeholder="এই শব্দ নিয়ে আপনার মন্তব্য"></textarea>
- <button class="primary" type="submit">মন্তব্য করুন</button><p class="form-msg" id="commentMsg"></p></form>
- <p class="muted">মন্তব্য পর্যালোচনার পর প্রকাশিত হয়।</p></div>`;
- $('#modal').hidden=false;
- const post=async(url,data,msgEl)=>{msgEl.textContent='পাঠানো হচ্ছে…';
-  try{const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
-  const d=await r.json();msgEl.textContent=d.message||d.error||'হয়ে গেছে';return r.ok;}
-  catch(e){msgEl.textContent='পাঠানো যায়নি, আবার চেষ্টা করুন';return false;}};
- $('#corrForm').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target).entries());
-  if(await post('/api/words/'+id+'/corrections',f,$('#corrMsg')))e.target.reset();};
+ <button class="primary" type="submit">সংশোধন পাঠান</button><p class="form-msg" id="corrMsg"></p></form></div>`;
+  m.hidden=false;
+  $('#corrForm').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target).entries());
+   if(await post('/api/words/'+id+'/corrections',f,$('#corrMsg')))e.target.reset();};};
  $('#commentForm').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target).entries());
   if(await post('/api/words/'+id+'/comments',f,$('#commentMsg')))e.target.reset();};
  const cd=await api('/api/words/'+id+'/comments');
