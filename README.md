@@ -23,8 +23,8 @@ npm test
 ```
 
 ## Data note
-Entries are compiled from common regional usage in original wording; no dictionary text copied. Regional variation exists — corrections welcome.
+The collection brings together everyday regional words from across Bangladesh. Pronunciation and meaning can vary even within a region — contributions from every corner of the country help the collection grow.
 
 ## References
 
-Compiled from common regional usage; no dictionary text copied. Reference works for verification: Bangla Academy *Ancholik Bhashar Abhidhan* (আঞ্চলিক ভাষার অভিধান) and Banglapedia dialect entries — cited as references only. Regional variation exists within each region.
+Reference works consulted for verification: Bangla Academy *Ancholik Bhashar Abhidhan* (আঞ্চলিক ভাষার অভিধান) and Banglapedia.
