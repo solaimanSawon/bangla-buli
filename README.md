@@ -2,7 +2,7 @@
 
 Bangladesh regional dialect dictionary — learn a regional word's standard/book Bangla meaning.
 
-**Live Demo:** https://bangla-buli.vercel.app
+**Live Demo:** https://banglabuli.vercel.app
 
 ## Features
 - 1,474 curated entries across 11 regions (Chattogram, Sylhet, Noakhali, Barishal, Rangpur, Rajshahi, Khulna, Mymensingh, Cumilla, Tangail, old Dhaka)
