@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/admin/
 
-Sitemap: https://bangla-buli.vercel.app/sitemap.xml
+Sitemap: https://banglabuli.vercel.app/sitemap.xml
